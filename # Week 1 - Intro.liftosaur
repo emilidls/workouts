@@ -1,0 +1,1333 @@
+# Week 1 - Intro
+## Full Body
+// Swap options: Lying Leg Curl; Nordic Ham Curl.
+Seated Leg Curl / 1x6-8 @9+, 1x6-8 @10+ / 55lb+ / 90s / warmup: 1x8 60% / progress: custom() {~
+  if (completedReps > 0) {
+    weights = min(completedWeights)
+    if (week != 1 && week != 7 && completedReps >= reps && min(completedWeights) > 0lb) {
+      weights = min(completedWeights) + 5lb
+    }
+  }
+~}
+
+// 20lb as entered by user; confirm the app uses the same convention for bar weight. Use safeties; never attempt a failed rep. Swap options: Smith Machine Squat; Hack Squat; other squat variation.
+Squat / 1x6-8 @7+, 1x6-8 @8+ / 20lb+ / 240s / warmup: 1x8 50%, 1x5 70% / progress: custom() {~
+  if (completedReps > 0) {
+    weights = min(completedWeights)
+    if (week != 1 && week != 7 && completedReps >= reps && min(completedWeights) > 0lb) {
+      weights = min(completedWeights) + 5lb
+    }
+  }
+~}
+
+// 20lb as entered by user; use same convention for bar weight. Use safeties or spotter; no forced failed reps. Swap options: Incline Bench Press, Smith Machine; Incline Bench Press, Dumbbell.
+Incline Bench Press / 1x6-8 @8+, 1x6-8 @9+ / 20lb+ / 240s / warmup: 1x8 50%, 1x5 70% / progress: custom() {~
+  if (completedReps > 0) {
+    weights = min(completedWeights)
+    if (week != 1 && week != 7 && completedReps >= reps && min(completedWeights) > 0lb) {
+      weights = min(completedWeights) + 5lb
+    }
+  }
+~}
+
+// Use an incline bench and raise arms in a Y shape. Start light. Swap options: Cable Y Raise; Lateral Raise, Leverage Machine.
+Incline DB Y Raise / 1x8-10 @10+ / 5lb+ / 90s / warmup: 1x8 60% / progress: custom() {~
+  if (completedReps > 0) {
+    weights = min(completedWeights)
+    if (week != 1 && week != 7 && completedReps >= reps && min(completedWeights) > 0lb) {
+      weights = min(completedWeights) + 2.5lb
+    }
+  }
+~}
+
+// Wide grip; replaces the wide-grip pull-up. Swap options: Single-arm cable pulldown.
+wide: Lat Pulldown / 1x6-8 @8+, 1x6-8 @9+ / 15lb+ / 150s / warmup: 1x8 60% / progress: custom() {~
+  if (completedReps > 0) {
+    weights = min(completedWeights)
+    if (week != 1 && week != 7 && completedReps >= reps && min(completedWeights) > 0lb) {
+      weights = min(completedWeights) + 5lb
+    }
+  }
+~}
+
+// Same exercise on Full Body and Lower. Increase only after the Lower session, never twice in the same week. Swap options: Calf Press on Leg Press; Donkey Calf Raise.
+Standing Calf Raise, Smith Machine / 1x6-8 @10+ / 20lb+ / 90s / warmup: 1x8 60% / progress: custom() {~
+  if (completedReps > 0) {
+    weights = min(completedWeights)
+    if (week != 1 && week != 7 && completedReps >= reps && min(completedWeights) > 0lb && dayInWeek == 3) {
+      weights = min(completedWeights) + 5lb
+    }
+  }
+~}
+
+## Upper
+// Close grip; keep separate load from wide-grip pulldown. Swap options: Single-arm cable pulldown. 0lb is a placeholder; enter a suitable real working load before lifting.
+close: Lat Pulldown / 1x8-10 @8+, 1x8-10 @9+ / 0lb+ / 150s / warmup: 1x8 50%, 1x5 70% / progress: custom() {~
+  if (completedReps > 0) {
+    weights = min(completedWeights)
+    if (week != 1 && week != 7 && completedReps >= reps && min(completedWeights) > 0lb) {
+      weights = min(completedWeights) + 5lb
+    }
+  }
+~}
+
+// Use the chest-supported setup, not unsupported T-bar rows. Swap options: Chest-supported machine row; chest-supported dumbbell row. 0lb is a placeholder; enter a suitable real working load before lifting.
+T Bar Row / 1x8-10 @8+, 1x8-10 @9+ / 0lb+ / 150s / warmup: 1x8 50%, 1x5 70% / progress: custom() {~
+  if (completedReps > 0) {
+    weights = min(completedWeights)
+    if (week != 1 && week != 7 && completedReps >= reps && min(completedWeights) > 0lb) {
+      weights = min(completedWeights) + 5lb
+    }
+  }
+~}
+
+// Swap options: Shrug, Barbell; cable shrug-in. 0lb is a placeholder; enter a suitable real working load before lifting.
+Shrug, Leverage Machine / 1x6-8 @9+ / 0lb+ / 90s / warmup: 1x8 60% / progress: custom() {~
+  if (completedReps > 0) {
+    weights = min(completedWeights)
+    if (week != 1 && week != 7 && completedReps >= reps && min(completedWeights) > 0lb) {
+      weights = min(completedWeights) + 5lb
+    }
+  }
+~}
+
+// Swap options: Bench Press, Smith Machine; Bench Press, Dumbbell. 0lb is a placeholder; enter a suitable real working load before lifting.
+Chest Press, Leverage Machine / 1x8-10 @8+, 1x8-10 @9+ / 0lb+ / 240s / warmup: 1x8 50%, 1x5 70% / progress: custom() {~
+  if (completedReps > 0) {
+    weights = min(completedWeights)
+    if (week != 1 && week != 7 && completedReps >= reps && min(completedWeights) > 0lb) {
+      weights = min(completedWeights) + 5lb
+    }
+  }
+~}
+
+// Set cable around hip height; perform reps on each side before marking each set complete. Swap options: Lateral Raise, Dumbbell; Lateral Raise, Leverage Machine. 0lb is a placeholder; enter a suitable real working load before lifting.
+Lateral Raise, Cable / 1x8-10 @9+, 1x8-10 @10+ / 0lb+ / 90s / warmup: 1x8 60% / progress: custom() {~
+  if (completedReps > 0) {
+    weights = min(completedWeights)
+    if (week != 1 && week != 7 && completedReps >= reps && min(completedWeights) > 0lb) {
+      weights = min(completedWeights) + 2.5lb
+    }
+  }
+~}
+
+// Use one arm at a time; perform the prescribed reps on each side before marking a set complete. Swap options: Lying reverse dumbbell fly; reverse cable crossover. 0lb is a placeholder; enter a suitable real working load before lifting.
+Reverse Fly, Leverage Machine / 1x8-10 @10+ / 0lb+ / 90s / warmup: 1x8 60% / progress: custom() {~
+  if (completedReps > 0) {
+    weights = min(completedWeights)
+    if (week != 1 && week != 7 && completedReps >= reps && min(completedWeights) > 0lb) {
+      weights = min(completedWeights) + 2.5lb
+    }
+  }
+~}
+
+// Swap options: Weighted Crunch; machine crunch. 0lb is a placeholder; enter a suitable real working load before lifting.
+Crunch, Cable / 1x6-8 @9+, 1x6-8 @10+ / 0lb+ / 90s / warmup: 1x8 60% / progress: custom() {~
+  if (completedReps > 0) {
+    weights = min(completedWeights)
+    if (week != 1 && week != 7 && completedReps >= reps && min(completedWeights) > 0lb) {
+      weights = min(completedWeights) + 5lb
+    }
+  }
+~}
+
+// One working set to start; add a second only if well tolerated. Keep 3 reps in reserve. No automatic load increase. Swap options: Seated DB Good Morning.
+Back Extension, Bodyweight / 1x10 @7+ / 0lb+ / 90s / warmup: 1x8 60% / progress: none
+
+// Set 1 = left, set 2 = right. Ten controlled reps on each side; no forced range or failure. No automatic load increase. Swap options: Seated Lateral Flexion.
+Lateral Flexion on Back Extension / 1x10 @7+ (Left), 1x10 @7+ (Right) / 0lb+ / 60s / warmup: 1x8 60% / progress: none
+
+// Optional swap for Back Extension; use 1-2 sets only if tolerated.
+Seated DB Good Morning / 1x10 @7+ / 0lb+ / 90s / warmup: 1x8 60% / used: none / progress: none
+
+// Optional swap for Lateral Flexion; 10 per side.
+Seated Lateral Flexion / 1x10 @7+ (Left), 1x10 @7+ (Right) / 0lb+ / 60s / warmup: 1x8 60% / used: none / progress: none
+
+## Lower
+// Swap options: Reverse Nordic; Sissy Squat. 0lb is a placeholder; enter a suitable real working load before lifting.
+Leg Extension / 1x8-10 @9+, 1x8-10 @10+ / 0lb+ / 90s / warmup: 1x8 60% / progress: custom() {~
+  if (completedReps > 0) {
+    weights = min(completedWeights)
+    if (week != 1 && week != 7 && completedReps >= reps && min(completedWeights) > 0lb) {
+      weights = min(completedWeights) + 5lb
+    }
+  }
+~}
+
+// Swap options: Romanian Deadlift, Dumbbell; seated cable deadlift. 0lb is a placeholder; enter a suitable real working load before lifting.
+Romanian Deadlift, Barbell / 1x6-8 @7+, 1x6-8 @8+ / 0lb+ / 150s / warmup: 1x8 50%, 1x5 70% / progress: custom() {~
+  if (completedReps > 0) {
+    weights = min(completedWeights)
+    if (week != 1 && week != 7 && completedReps >= reps && min(completedWeights) > 0lb) {
+      weights = min(completedWeights) + 5lb
+    }
+  }
+~}
+
+// Swap options: Hip Thrust, Barbell; 45-degree back extension. 0lb is a placeholder; enter a suitable real working load before lifting.
+Hip Thrust, Leverage Machine / 1x6-8 @8+, 1x6-8 @9+ / 0lb+ / 150s / warmup: 1x8 50%, 1x5 70% / progress: custom() {~
+  if (completedReps > 0) {
+    weights = min(completedWeights)
+    if (week != 1 && week != 7 && completedReps >= reps && min(completedWeights) > 0lb) {
+      weights = min(completedWeights) + 5lb
+    }
+  }
+~}
+
+// Stop at technical failure; do not attempt a failed rep. Swap options: Squat, Smith Machine; Squat, Barbell. 0lb is a placeholder; enter a suitable real working load before lifting.
+Leg Press / 1x6-8 @9+ / 0lb+ / 150s / warmup: 1x8 50%, 1x5 70% / progress: custom() {~
+  if (completedReps > 0) {
+    weights = min(completedWeights)
+    if (week != 1 && week != 7 && completedReps >= reps && min(completedWeights) > 0lb) {
+      weights = min(completedWeights) + 5lb
+    }
+  }
+~}
+
+// Same exercise on Full Body and Lower. Increase only after the Lower session, never twice in the same week. Swap options: Calf Press on Leg Press; Donkey Calf Raise.
+Standing Calf Raise, Smith Machine / 1x8-10 @9+, 1x8-10 @10+ / 20lb+ / 90s / warmup: 1x8 60%
+
+## Arms and Delts
+// Perform Bayesian curl with cable behind body. Swap options: Incline Curl; standing dumbbell curl. 0lb is a placeholder; enter a suitable real working load before lifting.
+Bicep Curl, Cable / 1x6-8 @9+, 1x6-8 @10+ / 0lb+ / 90s / warmup: 1x8 60% / progress: custom() {~
+  if (completedReps > 0) {
+    weights = min(completedWeights)
+    if (week != 1 && week != 7 && completedReps >= reps && min(completedWeights) > 0lb) {
+      weights = min(completedWeights) + 2.5lb
+    }
+  }
+~}
+
+// Use overhead cable setup. Swap options: Overhead dumbbell triceps extension; Skullcrusher. 0lb is a placeholder; enter a suitable real working load before lifting.
+Triceps Extension, Cable / 1x8-10 @9+, 1x8-10 @10+ / 0lb+ / 90s / warmup: 1x8 60% / progress: custom() {~
+  if (completedReps > 0) {
+    weights = min(completedWeights)
+    if (week != 1 && week != 7 && completedReps >= reps && min(completedWeights) > 0lb) {
+      weights = min(completedWeights) + 2.5lb
+    }
+  }
+~}
+
+// Modified Zottman: hammer grip upward, palms up on descent. Swap options: Standard hammer curl; preacher hammer curl. 0lb is a placeholder; enter a suitable real working load before lifting.
+Hammer Curl / 1x8-10 @10+ / 0lb+ / 90s / warmup: 1x8 60% / progress: custom() {~
+  if (completedReps > 0) {
+    weights = min(completedWeights)
+    if (week != 1 && week != 7 && completedReps >= reps && min(completedWeights) > 0lb) {
+      weights = min(completedWeights) + 2.5lb
+    }
+  }
+~}
+
+// Cable triceps kickback, not a glute kickback; keep upper arm behind torso. Swap options: Seated dip machine; close-grip dip. 0lb is a placeholder; enter a suitable real working load before lifting.
+Cable Kickback / 1x8-10 @9+, 1x8-10 @10+ / 0lb+ / 90s / warmup: 1x8 60% / progress: custom() {~
+  if (completedReps > 0) {
+    weights = min(completedWeights)
+    if (week != 1 && week != 7 && completedReps >= reps && min(completedWeights) > 0lb) {
+      weights = min(completedWeights) + 2.5lb
+    }
+  }
+~}
+
+// Swap options: Cable wrist curl. 0lb is a placeholder; enter a suitable real working load before lifting.
+Wrist Curl, Dumbbell / 1x8-10 @9+, 1x8-10 @10+ / 0lb+ / 90s / warmup: 1x8 60% / progress: custom() {~
+  if (completedReps > 0) {
+    weights = min(completedWeights)
+    if (week != 1 && week != 7 && completedReps >= reps && min(completedWeights) > 0lb) {
+      weights = min(completedWeights) + 2.5lb
+    }
+  }
+~}
+
+// Swap options: Cable wrist extension. 0lb is a placeholder; enter a suitable real working load before lifting.
+Reverse Wrist Curl, Dumbbell / 1x8-10 @9+, 1x8-10 @10+ / 0lb+ / 90s / warmup: 1x8 60% / progress: custom() {~
+  if (completedReps > 0) {
+    weights = min(completedWeights)
+    if (week != 1 && week != 7 && completedReps >= reps && min(completedWeights) > 0lb) {
+      weights = min(completedWeights) + 2.5lb
+    }
+  }
+~}
+
+// Alternate arms; reps per arm. Swap options: Bicep Curl, Barbell; Bicep Curl, EZ Bar. 0lb is a placeholder; enter a suitable real working load before lifting.
+Bicep Curl, Dumbbell / 1x6-8 @10+ / 0lb+ / 90s / warmup: 1x8 60% / progress: custom() {~
+  if (completedReps > 0) {
+    weights = min(completedWeights)
+    if (week != 1 && week != 7 && completedReps >= reps && min(completedWeights) > 0lb) {
+      weights = min(completedWeights) + 2.5lb
+    }
+  }
+~}
+
+// Swap options: Lateral Raise, Cable; Lateral Raise, Dumbbell. 0lb is a placeholder; enter a suitable real working load before lifting.
+Lateral Raise, Leverage Machine / 1x8-10 @9+, 1x8-10 @10+ / 0lb+ / 90s / warmup: 1x8 60% / progress: custom() {~
+  if (completedReps > 0) {
+    weights = min(completedWeights)
+    if (week != 1 && week != 7 && completedReps >= reps && min(completedWeights) > 0lb) {
+      weights = min(completedWeights) + 2.5lb
+    }
+  }
+~}
+
+// One working set to start; add a second only if well tolerated. Keep 3 reps in reserve. No automatic load increase. Swap options: Seated DB Good Morning.
+Back Extension, Bodyweight / 1x10 @7+ / 0lb+ / 90s / warmup: 1x8 60%
+
+// Set 1 = left, set 2 = right. Ten controlled reps on each side; no forced range or failure. No automatic load increase. Swap options: Seated Lateral Flexion.
+Lateral Flexion on Back Extension / 1x10 @7+ (Left), 1x10 @7+ (Right) / 0lb+ / 60s / warmup: 1x8 60%
+
+
+# Week 2 - Block 1
+## Full Body
+// Swap options: Lying Leg Curl; Nordic Ham Curl.
+Seated Leg Curl / 2x6-8 @10+ / 55lb+ / 90s / warmup: 1x8 60%
+
+// 20lb as entered by user; confirm the app uses the same convention for bar weight. Use safeties; never attempt a failed rep. Swap options: Smith Machine Squat; Hack Squat; other squat variation.
+Squat / 1x6-8 @9+, 1x6-8 @10+ / 20lb+ / 240s / warmup: 1x8 50%, 1x5 70%
+
+// 20lb as entered by user; use same convention for bar weight. Use safeties or spotter; no forced failed reps. Swap options: Incline Bench Press, Smith Machine; Incline Bench Press, Dumbbell.
+Incline Bench Press / 1x6-8 @9+, 1x6-8 @10+ / 20lb+ / 240s / warmup: 1x8 50%, 1x5 70%
+
+// Use an incline bench and raise arms in a Y shape. Start light. Swap options: Cable Y Raise; Lateral Raise, Leverage Machine.
+Incline DB Y Raise / 1x8-10 @10+ / 5lb+ / 90s / warmup: 1x8 60%
+
+// Wide grip; replaces the wide-grip pull-up. Swap options: Single-arm cable pulldown.
+wide: Lat Pulldown / 1x6-8 @9+, 1x6-8 @10+ / 15lb+ / 150s / warmup: 1x8 60%
+
+// Same exercise on Full Body and Lower. Increase only after the Lower session, never twice in the same week. Swap options: Calf Press on Leg Press; Donkey Calf Raise.
+Standing Calf Raise, Smith Machine / 1x6-8 @10+ / 20lb+ / 90s / warmup: 1x8 60%
+
+## Upper
+// Close grip; keep separate load from wide-grip pulldown. Swap options: Single-arm cable pulldown.
+close: Lat Pulldown / 1x8-10 @9+, 1x8-10 @10+ / 0lb+ / 150s / warmup: 1x8 50%, 1x5 70%
+
+// Use the chest-supported setup, not unsupported T-bar rows. Swap options: Chest-supported machine row; chest-supported dumbbell row.
+T Bar Row / 1x8-10 @9+, 1x8-10 @10+ / 0lb+ / 150s / warmup: 1x8 50%, 1x5 70%
+
+// Swap options: Shrug, Barbell; cable shrug-in.
+Shrug, Leverage Machine / 1x6-8 @10+ / 0lb+ / 90s / warmup: 1x8 60%
+
+// Swap options: Bench Press, Smith Machine; Bench Press, Dumbbell.
+Chest Press, Leverage Machine / 1x8-10 @9+, 1x8-10 @10+ / 0lb+ / 240s / warmup: 1x8 50%, 1x5 70%
+
+// Set cable around hip height; perform reps on each side before marking each set complete. Swap options: Lateral Raise, Dumbbell; Lateral Raise, Leverage Machine.
+Lateral Raise, Cable / 2x8-10 @10+ / 0lb+ / 90s / warmup: 1x8 60%
+
+// Use one arm at a time; perform the prescribed reps on each side before marking a set complete. Swap options: Lying reverse dumbbell fly; reverse cable crossover.
+Reverse Fly, Leverage Machine / 1x8-10 @10+ / 0lb+ / 90s / warmup: 1x8 60%
+
+// Swap options: Weighted Crunch; machine crunch.
+Crunch, Cable / 2x6-8 @10+ / 0lb+ / 90s / warmup: 1x8 60%
+
+// One working set to start; add a second only if well tolerated. Keep 3 reps in reserve. No automatic load increase. Swap options: Seated DB Good Morning.
+Back Extension, Bodyweight / 1x10 @7+ / 0lb+ / 90s / warmup: 1x8 60%
+
+// Set 1 = left, set 2 = right. Ten controlled reps on each side; no forced range or failure. No automatic load increase. Swap options: Seated Lateral Flexion.
+Lateral Flexion on Back Extension / 1x10 @7+ (Left), 1x10 @7+ (Right) / 0lb+ / 60s / warmup: 1x8 60%
+
+## Lower
+// Swap options: Reverse Nordic; Sissy Squat.
+Leg Extension / 2x8-10 @10+ / 0lb+ / 90s / warmup: 1x8 60%
+
+// Swap options: Romanian Deadlift, Dumbbell; seated cable deadlift.
+Romanian Deadlift, Barbell / 1x6-8 @8+, 1x6-8 @9+ / 0lb+ / 150s / warmup: 1x8 50%, 1x5 70%
+
+// Swap options: Hip Thrust, Barbell; 45-degree back extension.
+Hip Thrust, Leverage Machine / 1x6-8 @9+, 1x6-8 @10+ / 0lb+ / 150s / warmup: 1x8 50%, 1x5 70%
+
+// Stop at technical failure; do not attempt a failed rep. Swap options: Squat, Smith Machine; Squat, Barbell.
+Leg Press / 1x6-8 @10+ / 0lb+ / 150s / warmup: 1x8 50%, 1x5 70%
+
+// Same exercise on Full Body and Lower. Increase only after the Lower session, never twice in the same week. Swap options: Calf Press on Leg Press; Donkey Calf Raise.
+Standing Calf Raise, Smith Machine / 2x8-10 @10+ / 20lb+ / 90s / warmup: 1x8 60%
+
+## Arms and Delts
+// Perform Bayesian curl with cable behind body. Swap options: Incline Curl; standing dumbbell curl.
+Bicep Curl, Cable / 2x6-8 @10+ / 0lb+ / 90s / warmup: 1x8 60%
+
+// Use overhead cable setup. Swap options: Overhead dumbbell triceps extension; Skullcrusher.
+Triceps Extension, Cable / 2x8-10 @10+ / 0lb+ / 90s / warmup: 1x8 60%
+
+// Modified Zottman: hammer grip upward, palms up on descent. Swap options: Standard hammer curl; preacher hammer curl.
+Hammer Curl / 1x8-10 @10+ / 0lb+ / 90s / warmup: 1x8 60%
+
+// Cable triceps kickback, not a glute kickback; keep upper arm behind torso. Swap options: Seated dip machine; close-grip dip.
+Cable Kickback / 2x8-10 @10+ / 0lb+ / 90s / warmup: 1x8 60%
+
+// Swap options: Cable wrist curl.
+Wrist Curl, Dumbbell / 2x8-10 @10+ / 0lb+ / 90s / warmup: 1x8 60%
+
+// Swap options: Cable wrist extension.
+Reverse Wrist Curl, Dumbbell / 2x8-10 @10+ / 0lb+ / 90s / warmup: 1x8 60%
+
+// Alternate arms; reps per arm. Swap options: Bicep Curl, Barbell; Bicep Curl, EZ Bar.
+Bicep Curl, Dumbbell / 1x6-8 @10+ / 0lb+ / 90s / warmup: 1x8 60%
+
+// Swap options: Lateral Raise, Cable; Lateral Raise, Dumbbell.
+Lateral Raise, Leverage Machine / 2x8-10 @10+ / 0lb+ / 90s / warmup: 1x8 60%
+
+// One working set to start; add a second only if well tolerated. Keep 3 reps in reserve. No automatic load increase. Swap options: Seated DB Good Morning.
+Back Extension, Bodyweight / 1x10 @7+ / 0lb+ / 90s / warmup: 1x8 60%
+
+// Set 1 = left, set 2 = right. Ten controlled reps on each side; no forced range or failure. No automatic load increase. Swap options: Seated Lateral Flexion.
+Lateral Flexion on Back Extension / 1x10 @7+ (Left), 1x10 @7+ (Right) / 0lb+ / 60s / warmup: 1x8 60%
+
+
+# Week 3 - Block 1
+## Full Body
+// Swap options: Lying Leg Curl; Nordic Ham Curl.
+Seated Leg Curl / 2x6-8 @10+ / 55lb+ / 90s / warmup: 1x8 60%
+
+// 20lb as entered by user; confirm the app uses the same convention for bar weight. Use safeties; never attempt a failed rep. Swap options: Smith Machine Squat; Hack Squat; other squat variation.
+Squat / 1x6-8 @9+, 1x6-8 @10+ / 20lb+ / 240s / warmup: 1x8 50%, 1x5 70%
+
+// 20lb as entered by user; use same convention for bar weight. Use safeties or spotter; no forced failed reps. Swap options: Incline Bench Press, Smith Machine; Incline Bench Press, Dumbbell.
+Incline Bench Press / 1x6-8 @9+, 1x6-8 @10+ / 20lb+ / 240s / warmup: 1x8 50%, 1x5 70%
+
+// Use an incline bench and raise arms in a Y shape. Start light. Swap options: Cable Y Raise; Lateral Raise, Leverage Machine.
+Incline DB Y Raise / 1x8-10 @10+ / 5lb+ / 90s / warmup: 1x8 60%
+
+// Wide grip; replaces the wide-grip pull-up. Swap options: Single-arm cable pulldown.
+wide: Lat Pulldown / 1x6-8 @9+, 1x6-8 @10+ / 15lb+ / 150s / warmup: 1x8 60%
+
+// Same exercise on Full Body and Lower. Increase only after the Lower session, never twice in the same week. Swap options: Calf Press on Leg Press; Donkey Calf Raise.
+Standing Calf Raise, Smith Machine / 1x6-8 @10+ / 20lb+ / 90s / warmup: 1x8 60%
+
+## Upper
+// Close grip; keep separate load from wide-grip pulldown. Swap options: Single-arm cable pulldown.
+close: Lat Pulldown / 1x8-10 @9+, 1x8-10 @10+ / 0lb+ / 150s / warmup: 1x8 50%, 1x5 70%
+
+// Use the chest-supported setup, not unsupported T-bar rows. Swap options: Chest-supported machine row; chest-supported dumbbell row.
+T Bar Row / 1x8-10 @9+, 1x8-10 @10+ / 0lb+ / 150s / warmup: 1x8 50%, 1x5 70%
+
+// Swap options: Shrug, Barbell; cable shrug-in.
+Shrug, Leverage Machine / 1x6-8 @10+ / 0lb+ / 90s / warmup: 1x8 60%
+
+// Swap options: Bench Press, Smith Machine; Bench Press, Dumbbell.
+Chest Press, Leverage Machine / 1x8-10 @9+, 1x8-10 @10+ / 0lb+ / 240s / warmup: 1x8 50%, 1x5 70%
+
+// Set cable around hip height; perform reps on each side before marking each set complete. Swap options: Lateral Raise, Dumbbell; Lateral Raise, Leverage Machine.
+Lateral Raise, Cable / 2x8-10 @10+ / 0lb+ / 90s / warmup: 1x8 60%
+
+// Use one arm at a time; perform the prescribed reps on each side before marking a set complete. Swap options: Lying reverse dumbbell fly; reverse cable crossover.
+Reverse Fly, Leverage Machine / 1x8-10 @10+ / 0lb+ / 90s / warmup: 1x8 60%
+
+// Swap options: Weighted Crunch; machine crunch.
+Crunch, Cable / 2x6-8 @10+ / 0lb+ / 90s / warmup: 1x8 60%
+
+// One working set to start; add a second only if well tolerated. Keep 3 reps in reserve. No automatic load increase. Swap options: Seated DB Good Morning.
+Back Extension, Bodyweight / 1x10 @7+ / 0lb+ / 90s / warmup: 1x8 60%
+
+// Set 1 = left, set 2 = right. Ten controlled reps on each side; no forced range or failure. No automatic load increase. Swap options: Seated Lateral Flexion.
+Lateral Flexion on Back Extension / 1x10 @7+ (Left), 1x10 @7+ (Right) / 0lb+ / 60s / warmup: 1x8 60%
+
+## Lower
+// Swap options: Reverse Nordic; Sissy Squat.
+Leg Extension / 2x8-10 @10+ / 0lb+ / 90s / warmup: 1x8 60%
+
+// Swap options: Romanian Deadlift, Dumbbell; seated cable deadlift.
+Romanian Deadlift, Barbell / 1x6-8 @8+, 1x6-8 @9+ / 0lb+ / 150s / warmup: 1x8 50%, 1x5 70%
+
+// Swap options: Hip Thrust, Barbell; 45-degree back extension.
+Hip Thrust, Leverage Machine / 1x6-8 @9+, 1x6-8 @10+ / 0lb+ / 150s / warmup: 1x8 50%, 1x5 70%
+
+// Stop at technical failure; do not attempt a failed rep. Swap options: Squat, Smith Machine; Squat, Barbell.
+Leg Press / 1x6-8 @10+ / 0lb+ / 150s / warmup: 1x8 50%, 1x5 70%
+
+// Same exercise on Full Body and Lower. Increase only after the Lower session, never twice in the same week. Swap options: Calf Press on Leg Press; Donkey Calf Raise.
+Standing Calf Raise, Smith Machine / 2x8-10 @10+ / 20lb+ / 90s / warmup: 1x8 60%
+
+## Arms and Delts
+// Perform Bayesian curl with cable behind body. Swap options: Incline Curl; standing dumbbell curl.
+Bicep Curl, Cable / 2x6-8 @10+ / 0lb+ / 90s / warmup: 1x8 60%
+
+// Use overhead cable setup. Swap options: Overhead dumbbell triceps extension; Skullcrusher.
+Triceps Extension, Cable / 2x8-10 @10+ / 0lb+ / 90s / warmup: 1x8 60%
+
+// Modified Zottman: hammer grip upward, palms up on descent. Swap options: Standard hammer curl; preacher hammer curl.
+Hammer Curl / 1x8-10 @10+ / 0lb+ / 90s / warmup: 1x8 60%
+
+// Cable triceps kickback, not a glute kickback; keep upper arm behind torso. Swap options: Seated dip machine; close-grip dip.
+Cable Kickback / 2x8-10 @10+ / 0lb+ / 90s / warmup: 1x8 60%
+
+// Swap options: Cable wrist curl.
+Wrist Curl, Dumbbell / 2x8-10 @10+ / 0lb+ / 90s / warmup: 1x8 60%
+
+// Swap options: Cable wrist extension.
+Reverse Wrist Curl, Dumbbell / 2x8-10 @10+ / 0lb+ / 90s / warmup: 1x8 60%
+
+// Alternate arms; reps per arm. Swap options: Bicep Curl, Barbell; Bicep Curl, EZ Bar.
+Bicep Curl, Dumbbell / 1x6-8 @10+ / 0lb+ / 90s / warmup: 1x8 60%
+
+// Swap options: Lateral Raise, Cable; Lateral Raise, Dumbbell.
+Lateral Raise, Leverage Machine / 2x8-10 @10+ / 0lb+ / 90s / warmup: 1x8 60%
+
+// One working set to start; add a second only if well tolerated. Keep 3 reps in reserve. No automatic load increase. Swap options: Seated DB Good Morning.
+Back Extension, Bodyweight / 1x10 @7+ / 0lb+ / 90s / warmup: 1x8 60%
+
+// Set 1 = left, set 2 = right. Ten controlled reps on each side; no forced range or failure. No automatic load increase. Swap options: Seated Lateral Flexion.
+Lateral Flexion on Back Extension / 1x10 @7+ (Left), 1x10 @7+ (Right) / 0lb+ / 60s / warmup: 1x8 60%
+
+
+# Week 4 - Block 1
+## Full Body
+// Swap options: Lying Leg Curl; Nordic Ham Curl.
+Seated Leg Curl / 2x6-8 @10+ / 55lb+ / 90s / warmup: 1x8 60%
+
+// 20lb as entered by user; confirm the app uses the same convention for bar weight. Use safeties; never attempt a failed rep. Swap options: Smith Machine Squat; Hack Squat; other squat variation.
+Squat / 1x6-8 @9+, 1x6-8 @10+ / 20lb+ / 240s / warmup: 1x8 50%, 1x5 70%
+
+// 20lb as entered by user; use same convention for bar weight. Use safeties or spotter; no forced failed reps. Swap options: Incline Bench Press, Smith Machine; Incline Bench Press, Dumbbell.
+Incline Bench Press / 1x6-8 @9+, 1x6-8 @10+ / 20lb+ / 240s / warmup: 1x8 50%, 1x5 70%
+
+// Use an incline bench and raise arms in a Y shape. Start light. Swap options: Cable Y Raise; Lateral Raise, Leverage Machine.
+Incline DB Y Raise / 1x8-10 @10+ / 5lb+ / 90s / warmup: 1x8 60%
+
+// Wide grip; replaces the wide-grip pull-up. Swap options: Single-arm cable pulldown.
+wide: Lat Pulldown / 1x6-8 @9+, 1x6-8 @10+ / 15lb+ / 150s / warmup: 1x8 60%
+
+// Same exercise on Full Body and Lower. Increase only after the Lower session, never twice in the same week. Swap options: Calf Press on Leg Press; Donkey Calf Raise.
+Standing Calf Raise, Smith Machine / 1x6-8 @10+ / 20lb+ / 90s / warmup: 1x8 60%
+
+## Upper
+// Close grip; keep separate load from wide-grip pulldown. Swap options: Single-arm cable pulldown.
+close: Lat Pulldown / 1x8-10 @9+, 1x8-10 @10+ / 0lb+ / 150s / warmup: 1x8 50%, 1x5 70%
+
+// Use the chest-supported setup, not unsupported T-bar rows. Swap options: Chest-supported machine row; chest-supported dumbbell row.
+T Bar Row / 1x8-10 @9+, 1x8-10 @10+ / 0lb+ / 150s / warmup: 1x8 50%, 1x5 70%
+
+// Swap options: Shrug, Barbell; cable shrug-in.
+Shrug, Leverage Machine / 1x6-8 @10+ / 0lb+ / 90s / warmup: 1x8 60%
+
+// Swap options: Bench Press, Smith Machine; Bench Press, Dumbbell.
+Chest Press, Leverage Machine / 1x8-10 @9+, 1x8-10 @10+ / 0lb+ / 240s / warmup: 1x8 50%, 1x5 70%
+
+// Set cable around hip height; perform reps on each side before marking each set complete. Swap options: Lateral Raise, Dumbbell; Lateral Raise, Leverage Machine.
+Lateral Raise, Cable / 2x8-10 @10+ / 0lb+ / 90s / warmup: 1x8 60%
+
+// Use one arm at a time; perform the prescribed reps on each side before marking a set complete. Swap options: Lying reverse dumbbell fly; reverse cable crossover.
+Reverse Fly, Leverage Machine / 1x8-10 @10+ / 0lb+ / 90s / warmup: 1x8 60%
+
+// Swap options: Weighted Crunch; machine crunch.
+Crunch, Cable / 2x6-8 @10+ / 0lb+ / 90s / warmup: 1x8 60%
+
+// One working set to start; add a second only if well tolerated. Keep 3 reps in reserve. No automatic load increase. Swap options: Seated DB Good Morning.
+Back Extension, Bodyweight / 1x10 @7+ / 0lb+ / 90s / warmup: 1x8 60%
+
+// Set 1 = left, set 2 = right. Ten controlled reps on each side; no forced range or failure. No automatic load increase. Swap options: Seated Lateral Flexion.
+Lateral Flexion on Back Extension / 1x10 @7+ (Left), 1x10 @7+ (Right) / 0lb+ / 60s / warmup: 1x8 60%
+
+## Lower
+// Swap options: Reverse Nordic; Sissy Squat.
+Leg Extension / 2x8-10 @10+ / 0lb+ / 90s / warmup: 1x8 60%
+
+// Swap options: Romanian Deadlift, Dumbbell; seated cable deadlift.
+Romanian Deadlift, Barbell / 1x6-8 @8+, 1x6-8 @9+ / 0lb+ / 150s / warmup: 1x8 50%, 1x5 70%
+
+// Swap options: Hip Thrust, Barbell; 45-degree back extension.
+Hip Thrust, Leverage Machine / 1x6-8 @9+, 1x6-8 @10+ / 0lb+ / 150s / warmup: 1x8 50%, 1x5 70%
+
+// Stop at technical failure; do not attempt a failed rep. Swap options: Squat, Smith Machine; Squat, Barbell.
+Leg Press / 1x6-8 @10+ / 0lb+ / 150s / warmup: 1x8 50%, 1x5 70%
+
+// Same exercise on Full Body and Lower. Increase only after the Lower session, never twice in the same week. Swap options: Calf Press on Leg Press; Donkey Calf Raise.
+Standing Calf Raise, Smith Machine / 2x8-10 @10+ / 20lb+ / 90s / warmup: 1x8 60%
+
+## Arms and Delts
+// Perform Bayesian curl with cable behind body. Swap options: Incline Curl; standing dumbbell curl.
+Bicep Curl, Cable / 2x6-8 @10+ / 0lb+ / 90s / warmup: 1x8 60%
+
+// Use overhead cable setup. Swap options: Overhead dumbbell triceps extension; Skullcrusher.
+Triceps Extension, Cable / 2x8-10 @10+ / 0lb+ / 90s / warmup: 1x8 60%
+
+// Modified Zottman: hammer grip upward, palms up on descent. Swap options: Standard hammer curl; preacher hammer curl.
+Hammer Curl / 1x8-10 @10+ / 0lb+ / 90s / warmup: 1x8 60%
+
+// Cable triceps kickback, not a glute kickback; keep upper arm behind torso. Swap options: Seated dip machine; close-grip dip.
+Cable Kickback / 2x8-10 @10+ / 0lb+ / 90s / warmup: 1x8 60%
+
+// Swap options: Cable wrist curl.
+Wrist Curl, Dumbbell / 2x8-10 @10+ / 0lb+ / 90s / warmup: 1x8 60%
+
+// Swap options: Cable wrist extension.
+Reverse Wrist Curl, Dumbbell / 2x8-10 @10+ / 0lb+ / 90s / warmup: 1x8 60%
+
+// Alternate arms; reps per arm. Swap options: Bicep Curl, Barbell; Bicep Curl, EZ Bar.
+Bicep Curl, Dumbbell / 1x6-8 @10+ / 0lb+ / 90s / warmup: 1x8 60%
+
+// Swap options: Lateral Raise, Cable; Lateral Raise, Dumbbell.
+Lateral Raise, Leverage Machine / 2x8-10 @10+ / 0lb+ / 90s / warmup: 1x8 60%
+
+// One working set to start; add a second only if well tolerated. Keep 3 reps in reserve. No automatic load increase. Swap options: Seated DB Good Morning.
+Back Extension, Bodyweight / 1x10 @7+ / 0lb+ / 90s / warmup: 1x8 60%
+
+// Set 1 = left, set 2 = right. Ten controlled reps on each side; no forced range or failure. No automatic load increase. Swap options: Seated Lateral Flexion.
+Lateral Flexion on Back Extension / 1x10 @7+ (Left), 1x10 @7+ (Right) / 0lb+ / 60s / warmup: 1x8 60%
+
+
+# Week 5 - Block 1
+## Full Body
+// Swap options: Lying Leg Curl; Nordic Ham Curl.
+Seated Leg Curl / 2x6-8 @10+ / 55lb+ / 90s / warmup: 1x8 60%
+
+// 20lb as entered by user; confirm the app uses the same convention for bar weight. Use safeties; never attempt a failed rep. Swap options: Smith Machine Squat; Hack Squat; other squat variation.
+Squat / 1x6-8 @9+, 1x6-8 @10+ / 20lb+ / 240s / warmup: 1x8 50%, 1x5 70%
+
+// 20lb as entered by user; use same convention for bar weight. Use safeties or spotter; no forced failed reps. Swap options: Incline Bench Press, Smith Machine; Incline Bench Press, Dumbbell.
+Incline Bench Press / 1x6-8 @9+, 1x6-8 @10+ / 20lb+ / 240s / warmup: 1x8 50%, 1x5 70%
+
+// Use an incline bench and raise arms in a Y shape. Start light. Swap options: Cable Y Raise; Lateral Raise, Leverage Machine.
+Incline DB Y Raise / 1x8-10 @10+ / 5lb+ / 90s / warmup: 1x8 60%
+
+// Wide grip; replaces the wide-grip pull-up. Swap options: Single-arm cable pulldown.
+wide: Lat Pulldown / 1x6-8 @9+, 1x6-8 @10+ / 15lb+ / 150s / warmup: 1x8 60%
+
+// Same exercise on Full Body and Lower. Increase only after the Lower session, never twice in the same week. Swap options: Calf Press on Leg Press; Donkey Calf Raise.
+Standing Calf Raise, Smith Machine / 1x6-8 @10+ / 20lb+ / 90s / warmup: 1x8 60%
+
+## Upper
+// Close grip; keep separate load from wide-grip pulldown. Swap options: Single-arm cable pulldown.
+close: Lat Pulldown / 1x8-10 @9+, 1x8-10 @10+ / 0lb+ / 150s / warmup: 1x8 50%, 1x5 70%
+
+// Use the chest-supported setup, not unsupported T-bar rows. Swap options: Chest-supported machine row; chest-supported dumbbell row.
+T Bar Row / 1x8-10 @9+, 1x8-10 @10+ / 0lb+ / 150s / warmup: 1x8 50%, 1x5 70%
+
+// Swap options: Shrug, Barbell; cable shrug-in.
+Shrug, Leverage Machine / 1x6-8 @10+ / 0lb+ / 90s / warmup: 1x8 60%
+
+// Swap options: Bench Press, Smith Machine; Bench Press, Dumbbell.
+Chest Press, Leverage Machine / 1x8-10 @9+, 1x8-10 @10+ / 0lb+ / 240s / warmup: 1x8 50%, 1x5 70%
+
+// Set cable around hip height; perform reps on each side before marking each set complete. Swap options: Lateral Raise, Dumbbell; Lateral Raise, Leverage Machine.
+Lateral Raise, Cable / 2x8-10 @10+ / 0lb+ / 90s / warmup: 1x8 60%
+
+// Use one arm at a time; perform the prescribed reps on each side before marking a set complete. Swap options: Lying reverse dumbbell fly; reverse cable crossover.
+Reverse Fly, Leverage Machine / 1x8-10 @10+ / 0lb+ / 90s / warmup: 1x8 60%
+
+// Swap options: Weighted Crunch; machine crunch.
+Crunch, Cable / 2x6-8 @10+ / 0lb+ / 90s / warmup: 1x8 60%
+
+// One working set to start; add a second only if well tolerated. Keep 3 reps in reserve. No automatic load increase. Swap options: Seated DB Good Morning.
+Back Extension, Bodyweight / 1x10 @7+ / 0lb+ / 90s / warmup: 1x8 60%
+
+// Set 1 = left, set 2 = right. Ten controlled reps on each side; no forced range or failure. No automatic load increase. Swap options: Seated Lateral Flexion.
+Lateral Flexion on Back Extension / 1x10 @7+ (Left), 1x10 @7+ (Right) / 0lb+ / 60s / warmup: 1x8 60%
+
+## Lower
+// Swap options: Reverse Nordic; Sissy Squat.
+Leg Extension / 2x8-10 @10+ / 0lb+ / 90s / warmup: 1x8 60%
+
+// Swap options: Romanian Deadlift, Dumbbell; seated cable deadlift.
+Romanian Deadlift, Barbell / 1x6-8 @8+, 1x6-8 @9+ / 0lb+ / 150s / warmup: 1x8 50%, 1x5 70%
+
+// Swap options: Hip Thrust, Barbell; 45-degree back extension.
+Hip Thrust, Leverage Machine / 1x6-8 @9+, 1x6-8 @10+ / 0lb+ / 150s / warmup: 1x8 50%, 1x5 70%
+
+// Stop at technical failure; do not attempt a failed rep. Swap options: Squat, Smith Machine; Squat, Barbell.
+Leg Press / 1x6-8 @10+ / 0lb+ / 150s / warmup: 1x8 50%, 1x5 70%
+
+// Same exercise on Full Body and Lower. Increase only after the Lower session, never twice in the same week. Swap options: Calf Press on Leg Press; Donkey Calf Raise.
+Standing Calf Raise, Smith Machine / 2x8-10 @10+ / 20lb+ / 90s / warmup: 1x8 60%
+
+## Arms and Delts
+// Perform Bayesian curl with cable behind body. Swap options: Incline Curl; standing dumbbell curl.
+Bicep Curl, Cable / 2x6-8 @10+ / 0lb+ / 90s / warmup: 1x8 60%
+
+// Use overhead cable setup. Swap options: Overhead dumbbell triceps extension; Skullcrusher.
+Triceps Extension, Cable / 2x8-10 @10+ / 0lb+ / 90s / warmup: 1x8 60%
+
+// Modified Zottman: hammer grip upward, palms up on descent. Swap options: Standard hammer curl; preacher hammer curl.
+Hammer Curl / 1x8-10 @10+ / 0lb+ / 90s / warmup: 1x8 60%
+
+// Cable triceps kickback, not a glute kickback; keep upper arm behind torso. Swap options: Seated dip machine; close-grip dip.
+Cable Kickback / 2x8-10 @10+ / 0lb+ / 90s / warmup: 1x8 60%
+
+// Swap options: Cable wrist curl.
+Wrist Curl, Dumbbell / 2x8-10 @10+ / 0lb+ / 90s / warmup: 1x8 60%
+
+// Swap options: Cable wrist extension.
+Reverse Wrist Curl, Dumbbell / 2x8-10 @10+ / 0lb+ / 90s / warmup: 1x8 60%
+
+// Alternate arms; reps per arm. Swap options: Bicep Curl, Barbell; Bicep Curl, EZ Bar.
+Bicep Curl, Dumbbell / 1x6-8 @10+ / 0lb+ / 90s / warmup: 1x8 60%
+
+// Swap options: Lateral Raise, Cable; Lateral Raise, Dumbbell.
+Lateral Raise, Leverage Machine / 2x8-10 @10+ / 0lb+ / 90s / warmup: 1x8 60%
+
+// One working set to start; add a second only if well tolerated. Keep 3 reps in reserve. No automatic load increase. Swap options: Seated DB Good Morning.
+Back Extension, Bodyweight / 1x10 @7+ / 0lb+ / 90s / warmup: 1x8 60%
+
+// Set 1 = left, set 2 = right. Ten controlled reps on each side; no forced range or failure. No automatic load increase. Swap options: Seated Lateral Flexion.
+Lateral Flexion on Back Extension / 1x10 @7+ (Left), 1x10 @7+ (Right) / 0lb+ / 60s / warmup: 1x8 60%
+
+
+# Week 6 - Block 1
+## Full Body
+// Swap options: Lying Leg Curl; Nordic Ham Curl.
+Seated Leg Curl / 2x6-8 @10+ / 55lb+ / 90s / warmup: 1x8 60%
+
+// 20lb as entered by user; confirm the app uses the same convention for bar weight. Use safeties; never attempt a failed rep. Swap options: Smith Machine Squat; Hack Squat; other squat variation.
+Squat / 1x6-8 @9+, 1x6-8 @10+ / 20lb+ / 240s / warmup: 1x8 50%, 1x5 70%
+
+// 20lb as entered by user; use same convention for bar weight. Use safeties or spotter; no forced failed reps. Swap options: Incline Bench Press, Smith Machine; Incline Bench Press, Dumbbell.
+Incline Bench Press / 1x6-8 @9+, 1x6-8 @10+ / 20lb+ / 240s / warmup: 1x8 50%, 1x5 70%
+
+// Use an incline bench and raise arms in a Y shape. Start light. Swap options: Cable Y Raise; Lateral Raise, Leverage Machine.
+Incline DB Y Raise / 1x8-10 @10+ / 5lb+ / 90s / warmup: 1x8 60%
+
+// Wide grip; replaces the wide-grip pull-up. Swap options: Single-arm cable pulldown.
+wide: Lat Pulldown / 1x6-8 @9+, 1x6-8 @10+ / 15lb+ / 150s / warmup: 1x8 60%
+
+// Same exercise on Full Body and Lower. Increase only after the Lower session, never twice in the same week. Swap options: Calf Press on Leg Press; Donkey Calf Raise.
+Standing Calf Raise, Smith Machine / 1x6-8 @10+ / 20lb+ / 90s / warmup: 1x8 60%
+
+## Upper
+// Close grip; keep separate load from wide-grip pulldown. Swap options: Single-arm cable pulldown.
+close: Lat Pulldown / 1x8-10 @9+, 1x8-10 @10+ / 0lb+ / 150s / warmup: 1x8 50%, 1x5 70%
+
+// Use the chest-supported setup, not unsupported T-bar rows. Swap options: Chest-supported machine row; chest-supported dumbbell row.
+T Bar Row / 1x8-10 @9+, 1x8-10 @10+ / 0lb+ / 150s / warmup: 1x8 50%, 1x5 70%
+
+// Swap options: Shrug, Barbell; cable shrug-in.
+Shrug, Leverage Machine / 1x6-8 @10+ / 0lb+ / 90s / warmup: 1x8 60%
+
+// Swap options: Bench Press, Smith Machine; Bench Press, Dumbbell.
+Chest Press, Leverage Machine / 1x8-10 @9+, 1x8-10 @10+ / 0lb+ / 240s / warmup: 1x8 50%, 1x5 70%
+
+// Set cable around hip height; perform reps on each side before marking each set complete. Swap options: Lateral Raise, Dumbbell; Lateral Raise, Leverage Machine.
+Lateral Raise, Cable / 2x8-10 @10+ / 0lb+ / 90s / warmup: 1x8 60%
+
+// Use one arm at a time; perform the prescribed reps on each side before marking a set complete. Swap options: Lying reverse dumbbell fly; reverse cable crossover.
+Reverse Fly, Leverage Machine / 1x8-10 @10+ / 0lb+ / 90s / warmup: 1x8 60%
+
+// Swap options: Weighted Crunch; machine crunch.
+Crunch, Cable / 2x6-8 @10+ / 0lb+ / 90s / warmup: 1x8 60%
+
+// One working set to start; add a second only if well tolerated. Keep 3 reps in reserve. No automatic load increase. Swap options: Seated DB Good Morning.
+Back Extension, Bodyweight / 1x10 @7+ / 0lb+ / 90s / warmup: 1x8 60%
+
+// Set 1 = left, set 2 = right. Ten controlled reps on each side; no forced range or failure. No automatic load increase. Swap options: Seated Lateral Flexion.
+Lateral Flexion on Back Extension / 1x10 @7+ (Left), 1x10 @7+ (Right) / 0lb+ / 60s / warmup: 1x8 60%
+
+## Lower
+// Swap options: Reverse Nordic; Sissy Squat.
+Leg Extension / 2x8-10 @10+ / 0lb+ / 90s / warmup: 1x8 60%
+
+// Swap options: Romanian Deadlift, Dumbbell; seated cable deadlift.
+Romanian Deadlift, Barbell / 1x6-8 @8+, 1x6-8 @9+ / 0lb+ / 150s / warmup: 1x8 50%, 1x5 70%
+
+// Swap options: Hip Thrust, Barbell; 45-degree back extension.
+Hip Thrust, Leverage Machine / 1x6-8 @9+, 1x6-8 @10+ / 0lb+ / 150s / warmup: 1x8 50%, 1x5 70%
+
+// Stop at technical failure; do not attempt a failed rep. Swap options: Squat, Smith Machine; Squat, Barbell.
+Leg Press / 1x6-8 @10+ / 0lb+ / 150s / warmup: 1x8 50%, 1x5 70%
+
+// Same exercise on Full Body and Lower. Increase only after the Lower session, never twice in the same week. Swap options: Calf Press on Leg Press; Donkey Calf Raise.
+Standing Calf Raise, Smith Machine / 2x8-10 @10+ / 20lb+ / 90s / warmup: 1x8 60%
+
+## Arms and Delts
+// Perform Bayesian curl with cable behind body. Swap options: Incline Curl; standing dumbbell curl.
+Bicep Curl, Cable / 2x6-8 @10+ / 0lb+ / 90s / warmup: 1x8 60%
+
+// Use overhead cable setup. Swap options: Overhead dumbbell triceps extension; Skullcrusher.
+Triceps Extension, Cable / 2x8-10 @10+ / 0lb+ / 90s / warmup: 1x8 60%
+
+// Modified Zottman: hammer grip upward, palms up on descent. Swap options: Standard hammer curl; preacher hammer curl.
+Hammer Curl / 1x8-10 @10+ / 0lb+ / 90s / warmup: 1x8 60%
+
+// Cable triceps kickback, not a glute kickback; keep upper arm behind torso. Swap options: Seated dip machine; close-grip dip.
+Cable Kickback / 2x8-10 @10+ / 0lb+ / 90s / warmup: 1x8 60%
+
+// Swap options: Cable wrist curl.
+Wrist Curl, Dumbbell / 2x8-10 @10+ / 0lb+ / 90s / warmup: 1x8 60%
+
+// Swap options: Cable wrist extension.
+Reverse Wrist Curl, Dumbbell / 2x8-10 @10+ / 0lb+ / 90s / warmup: 1x8 60%
+
+// Alternate arms; reps per arm. Swap options: Bicep Curl, Barbell; Bicep Curl, EZ Bar.
+Bicep Curl, Dumbbell / 1x6-8 @10+ / 0lb+ / 90s / warmup: 1x8 60%
+
+// Swap options: Lateral Raise, Cable; Lateral Raise, Dumbbell.
+Lateral Raise, Leverage Machine / 2x8-10 @10+ / 0lb+ / 90s / warmup: 1x8 60%
+
+// One working set to start; add a second only if well tolerated. Keep 3 reps in reserve. No automatic load increase. Swap options: Seated DB Good Morning.
+Back Extension, Bodyweight / 1x10 @7+ / 0lb+ / 90s / warmup: 1x8 60%
+
+// Set 1 = left, set 2 = right. Ten controlled reps on each side; no forced range or failure. No automatic load increase. Swap options: Seated Lateral Flexion.
+Lateral Flexion on Back Extension / 1x10 @7+ (Left), 1x10 @7+ (Right) / 0lb+ / 60s / warmup: 1x8 60%
+
+
+# Week 7 - Deload
+## Full Body
+// Swap options: Lying Leg Curl; Nordic Ham Curl.
+Seated Leg Curl / 1x6-8 @9+, 1x6-8 @10+ / 55lb+ / 90s / warmup: 1x8 60%
+
+// 20lb as entered by user; confirm the app uses the same convention for bar weight. Use safeties; never attempt a failed rep. Swap options: Smith Machine Squat; Hack Squat; other squat variation.
+Squat / 1x6-8 @7+, 1x6-8 @8+ / 20lb+ / 240s / warmup: 1x8 50%, 1x5 70%
+
+// 20lb as entered by user; use same convention for bar weight. Use safeties or spotter; no forced failed reps. Swap options: Incline Bench Press, Smith Machine; Incline Bench Press, Dumbbell.
+Incline Bench Press / 1x6-8 @8+, 1x6-8 @9+ / 20lb+ / 240s / warmup: 1x8 50%, 1x5 70%
+
+// Use an incline bench and raise arms in a Y shape. Start light. Swap options: Cable Y Raise; Lateral Raise, Leverage Machine.
+Incline DB Y Raise / 1x8-10 @10+ / 5lb+ / 90s / warmup: 1x8 60%
+
+// Wide grip; replaces the wide-grip pull-up. Swap options: Single-arm cable pulldown.
+wide: Lat Pulldown / 1x6-8 @8+, 1x6-8 @9+ / 15lb+ / 150s / warmup: 1x8 60%
+
+// Same exercise on Full Body and Lower. Increase only after the Lower session, never twice in the same week. Swap options: Calf Press on Leg Press; Donkey Calf Raise.
+Standing Calf Raise, Smith Machine / 1x6-8 @10+ / 20lb+ / 90s / warmup: 1x8 60%
+
+## Upper
+// Close grip; keep separate load from wide-grip pulldown. Swap options: Single-arm cable pulldown.
+close: Lat Pulldown / 1x8-10 @8+, 1x8-10 @9+ / 0lb+ / 150s / warmup: 1x8 50%, 1x5 70%
+
+// Use the chest-supported setup, not unsupported T-bar rows. Swap options: Chest-supported machine row; chest-supported dumbbell row.
+T Bar Row / 1x8-10 @8+, 1x8-10 @9+ / 0lb+ / 150s / warmup: 1x8 50%, 1x5 70%
+
+// Swap options: Shrug, Barbell; cable shrug-in.
+Shrug, Leverage Machine / 1x6-8 @9+ / 0lb+ / 90s / warmup: 1x8 60%
+
+// Swap options: Bench Press, Smith Machine; Bench Press, Dumbbell.
+Chest Press, Leverage Machine / 1x8-10 @8+, 1x8-10 @9+ / 0lb+ / 240s / warmup: 1x8 50%, 1x5 70%
+
+// Set cable around hip height; perform reps on each side before marking each set complete. Swap options: Lateral Raise, Dumbbell; Lateral Raise, Leverage Machine.
+Lateral Raise, Cable / 1x8-10 @9+, 1x8-10 @10+ / 0lb+ / 90s / warmup: 1x8 60%
+
+// Use one arm at a time; perform the prescribed reps on each side before marking a set complete. Swap options: Lying reverse dumbbell fly; reverse cable crossover.
+Reverse Fly, Leverage Machine / 1x8-10 @10+ / 0lb+ / 90s / warmup: 1x8 60%
+
+// Swap options: Weighted Crunch; machine crunch.
+Crunch, Cable / 1x6-8 @9+, 1x6-8 @10+ / 0lb+ / 90s / warmup: 1x8 60%
+
+// One working set to start; add a second only if well tolerated. Keep 3 reps in reserve. No automatic load increase. Swap options: Seated DB Good Morning.
+Back Extension, Bodyweight / 1x10 @7+ / 0lb+ / 90s / warmup: 1x8 60%
+
+// Set 1 = left, set 2 = right. Ten controlled reps on each side; no forced range or failure. No automatic load increase. Swap options: Seated Lateral Flexion.
+Lateral Flexion on Back Extension / 1x10 @7+ (Left), 1x10 @7+ (Right) / 0lb+ / 60s / warmup: 1x8 60%
+
+## Lower
+// Swap options: Reverse Nordic; Sissy Squat.
+Leg Extension / 1x8-10 @9+, 1x8-10 @10+ / 0lb+ / 90s / warmup: 1x8 60%
+
+// Swap options: Romanian Deadlift, Dumbbell; seated cable deadlift.
+Romanian Deadlift, Barbell / 1x6-8 @7+, 1x6-8 @8+ / 0lb+ / 150s / warmup: 1x8 50%, 1x5 70%
+
+// Swap options: Hip Thrust, Barbell; 45-degree back extension.
+Hip Thrust, Leverage Machine / 1x6-8 @8+, 1x6-8 @9+ / 0lb+ / 150s / warmup: 1x8 50%, 1x5 70%
+
+// Stop at technical failure; do not attempt a failed rep. Swap options: Squat, Smith Machine; Squat, Barbell.
+Leg Press / 1x6-8 @9+ / 0lb+ / 150s / warmup: 1x8 50%, 1x5 70%
+
+// Same exercise on Full Body and Lower. Increase only after the Lower session, never twice in the same week. Swap options: Calf Press on Leg Press; Donkey Calf Raise.
+Standing Calf Raise, Smith Machine / 1x8-10 @9+, 1x8-10 @10+ / 20lb+ / 90s / warmup: 1x8 60%
+
+## Arms and Delts
+// Perform Bayesian curl with cable behind body. Swap options: Incline Curl; standing dumbbell curl.
+Bicep Curl, Cable / 1x6-8 @9+, 1x6-8 @10+ / 0lb+ / 90s / warmup: 1x8 60%
+
+// Use overhead cable setup. Swap options: Overhead dumbbell triceps extension; Skullcrusher.
+Triceps Extension, Cable / 1x8-10 @9+, 1x8-10 @10+ / 0lb+ / 90s / warmup: 1x8 60%
+
+// Modified Zottman: hammer grip upward, palms up on descent. Swap options: Standard hammer curl; preacher hammer curl.
+Hammer Curl / 1x8-10 @10+ / 0lb+ / 90s / warmup: 1x8 60%
+
+// Cable triceps kickback, not a glute kickback; keep upper arm behind torso. Swap options: Seated dip machine; close-grip dip.
+Cable Kickback / 1x8-10 @9+, 1x8-10 @10+ / 0lb+ / 90s / warmup: 1x8 60%
+
+// Swap options: Cable wrist curl.
+Wrist Curl, Dumbbell / 1x8-10 @9+, 1x8-10 @10+ / 0lb+ / 90s / warmup: 1x8 60%
+
+// Swap options: Cable wrist extension.
+Reverse Wrist Curl, Dumbbell / 1x8-10 @9+, 1x8-10 @10+ / 0lb+ / 90s / warmup: 1x8 60%
+
+// Alternate arms; reps per arm. Swap options: Bicep Curl, Barbell; Bicep Curl, EZ Bar.
+Bicep Curl, Dumbbell / 1x6-8 @10+ / 0lb+ / 90s / warmup: 1x8 60%
+
+// Swap options: Lateral Raise, Cable; Lateral Raise, Dumbbell.
+Lateral Raise, Leverage Machine / 1x8-10 @9+, 1x8-10 @10+ / 0lb+ / 90s / warmup: 1x8 60%
+
+// One working set to start; add a second only if well tolerated. Keep 3 reps in reserve. No automatic load increase. Swap options: Seated DB Good Morning.
+Back Extension, Bodyweight / 1x10 @7+ / 0lb+ / 90s / warmup: 1x8 60%
+
+// Set 1 = left, set 2 = right. Ten controlled reps on each side; no forced range or failure. No automatic load increase. Swap options: Seated Lateral Flexion.
+Lateral Flexion on Back Extension / 1x10 @7+ (Left), 1x10 @7+ (Right) / 0lb+ / 60s / warmup: 1x8 60%
+
+
+# Week 8 - Block 2
+## Full Body
+// Swap options: Lying Leg Curl; Nordic Ham Curl. Last-set technique: Lengthened partials after the last set, only if comfortable. Log the regular full-ROM reps only; perform extensions separately and do not count them toward progression. Skip if uncomfortable.
+Seated Leg Curl / 2x6-8 @10+ / 55lb+ / 90s / warmup: 1x8 60%
+
+// 20lb as entered by user; confirm the app uses the same convention for bar weight. Use safeties; never attempt a failed rep. Swap options: Smith Machine Squat; Hack Squat; other squat variation.
+Squat / 1x6-8 @9+, 1x6-8 @10+ / 20lb+ / 240s / warmup: 1x8 50%, 1x5 70%
+
+// 20lb as entered by user; use same convention for bar weight. Use safeties or spotter; no forced failed reps. Swap options: Incline Bench Press, Smith Machine; Incline Bench Press, Dumbbell.
+Incline Bench Press / 1x6-8 @9+, 1x6-8 @10+ / 20lb+ / 240s / warmup: 1x8 50%, 1x5 70%
+
+// Use an incline bench and raise arms in a Y shape. Start light. Swap options: Cable Y Raise; Lateral Raise, Leverage Machine.
+Incline DB Y Raise / 1x8-10 @10+ / 5lb+ / 90s / warmup: 1x8 60%
+
+// Wide grip; replaces the wide-grip pull-up. Swap options: Single-arm cable pulldown. Last-set technique: Lengthened partials after the last set, only if comfortable. Log the regular full-ROM reps only; perform extensions separately and do not count them toward progression. Skip if uncomfortable.
+wide: Lat Pulldown / 1x6-8 @9+, 1x6-8 @10+ / 15lb+ / 150s / warmup: 1x8 60%
+
+// Same exercise on Full Body and Lower. Increase only after the Lower session, never twice in the same week. Swap options: Calf Press on Leg Press; Donkey Calf Raise. Last-set technique: Lengthened partials after the last set, only if comfortable. Log the regular full-ROM reps only; perform extensions separately and do not count them toward progression. Skip if uncomfortable.
+Standing Calf Raise, Smith Machine / 1x6-8 @10+ / 20lb+ / 90s / warmup: 1x8 60%
+
+## Upper
+// Close grip; keep separate load from wide-grip pulldown. Swap options: Single-arm cable pulldown. Last-set technique: Lengthened partials after the last set, only if comfortable. Log the regular full-ROM reps only; perform extensions separately and do not count them toward progression. Skip if uncomfortable.
+close: Lat Pulldown / 1x8-10 @9+, 1x8-10 @10+ / 0lb+ / 150s / warmup: 1x8 50%, 1x5 70%
+
+// Use the chest-supported setup, not unsupported T-bar rows. Swap options: Chest-supported machine row; chest-supported dumbbell row. Last-set technique: Two drop sets after the last working set, reducing load about 25% each time. Log the regular full-ROM reps only; perform extensions separately and do not count them toward progression. Skip if uncomfortable.
+T Bar Row / 1x8-10 @9+, 1x8-10 @10+ / 0lb+ / 150s / warmup: 1x8 50%, 1x5 70%
+
+// Swap options: Shrug, Barbell; cable shrug-in.
+Shrug, Leverage Machine / 1x6-8 @10+ / 0lb+ / 90s / warmup: 1x8 60%
+
+// Swap options: Bench Press, Smith Machine; Bench Press, Dumbbell. Last-set technique: Optional 30-second loaded stretch after last set only if shoulder is comfortable. Log the regular full-ROM reps only; perform extensions separately and do not count them toward progression. Skip if uncomfortable.
+Chest Press, Leverage Machine / 1x8-10 @9+, 1x8-10 @10+ / 0lb+ / 240s / warmup: 1x8 50%, 1x5 70%
+
+// Set cable around hip height; perform reps on each side before marking each set complete. Swap options: Lateral Raise, Dumbbell; Lateral Raise, Leverage Machine.
+Lateral Raise, Cable / 2x8-10 @10+ / 0lb+ / 90s / warmup: 1x8 60%
+
+// Use one arm at a time; perform the prescribed reps on each side before marking a set complete. Swap options: Lying reverse dumbbell fly; reverse cable crossover.
+Reverse Fly, Leverage Machine / 1x8-10 @10+ / 0lb+ / 90s / warmup: 1x8 60%
+
+// Swap options: Weighted Crunch; machine crunch.
+Crunch, Cable / 2x6-8 @10+ / 0lb+ / 90s / warmup: 1x8 60%
+
+// One working set to start; add a second only if well tolerated. Keep 3 reps in reserve. No automatic load increase. Swap options: Seated DB Good Morning.
+Back Extension, Bodyweight / 1x10 @7+ / 0lb+ / 90s / warmup: 1x8 60%
+
+// Set 1 = left, set 2 = right. Ten controlled reps on each side; no forced range or failure. No automatic load increase. Swap options: Seated Lateral Flexion.
+Lateral Flexion on Back Extension / 1x10 @7+ (Left), 1x10 @7+ (Right) / 0lb+ / 60s / warmup: 1x8 60%
+
+## Lower
+// Swap options: Reverse Nordic; Sissy Squat. Last-set technique: Lengthened partials after the last set, only if comfortable. Log the regular full-ROM reps only; perform extensions separately and do not count them toward progression. Skip if uncomfortable.
+Leg Extension / 2x8-10 @10+ / 0lb+ / 90s / warmup: 1x8 60%
+
+// Swap options: Romanian Deadlift, Dumbbell; seated cable deadlift.
+Romanian Deadlift, Barbell / 1x6-8 @8+, 1x6-8 @9+ / 0lb+ / 150s / warmup: 1x8 50%, 1x5 70%
+
+// Swap options: Hip Thrust, Barbell; 45-degree back extension.
+Hip Thrust, Leverage Machine / 1x6-8 @9+, 1x6-8 @10+ / 0lb+ / 150s / warmup: 1x8 50%, 1x5 70%
+
+// Stop at technical failure; do not attempt a failed rep. Swap options: Squat, Smith Machine; Squat, Barbell.
+Leg Press / 1x6-8 @10+ / 0lb+ / 150s / warmup: 1x8 50%, 1x5 70%
+
+// Same exercise on Full Body and Lower. Increase only after the Lower session, never twice in the same week. Swap options: Calf Press on Leg Press; Donkey Calf Raise. Last-set technique: Lengthened partials after the last set, only if comfortable. Log the regular full-ROM reps only; perform extensions separately and do not count them toward progression. Skip if uncomfortable.
+Standing Calf Raise, Smith Machine / 2x8-10 @10+ / 20lb+ / 90s / warmup: 1x8 60%
+
+## Arms and Delts
+// Perform Bayesian curl with cable behind body. Swap options: Incline Curl; standing dumbbell curl.
+Bicep Curl, Cable / 2x6-8 @10+ / 0lb+ / 90s / warmup: 1x8 60%
+
+// Use overhead cable setup. Swap options: Overhead dumbbell triceps extension; Skullcrusher.
+Triceps Extension, Cable / 2x8-10 @10+ / 0lb+ / 90s / warmup: 1x8 60%
+
+// Modified Zottman: hammer grip upward, palms up on descent. Swap options: Standard hammer curl; preacher hammer curl.
+Hammer Curl / 1x8-10 @10+ / 0lb+ / 90s / warmup: 1x8 60%
+
+// Cable triceps kickback, not a glute kickback; keep upper arm behind torso. Swap options: Seated dip machine; close-grip dip. Last-set technique: Two drop sets after the last working set, reducing load about 25% each time. Log the regular full-ROM reps only; perform extensions separately and do not count them toward progression. Skip if uncomfortable.
+Cable Kickback / 2x8-10 @10+ / 0lb+ / 90s / warmup: 1x8 60%
+
+// Swap options: Cable wrist curl.
+Wrist Curl, Dumbbell / 2x8-10 @10+ / 0lb+ / 90s / warmup: 1x8 60%
+
+// Swap options: Cable wrist extension.
+Reverse Wrist Curl, Dumbbell / 2x8-10 @10+ / 0lb+ / 90s / warmup: 1x8 60%
+
+// Alternate arms; reps per arm. Swap options: Bicep Curl, Barbell; Bicep Curl, EZ Bar. Last-set technique: Two drop sets after the last working set, reducing load about 25% each time. Log the regular full-ROM reps only; perform extensions separately and do not count them toward progression. Skip if uncomfortable.
+Bicep Curl, Dumbbell / 1x6-8 @10+ / 0lb+ / 90s / warmup: 1x8 60%
+
+// Swap options: Lateral Raise, Cable; Lateral Raise, Dumbbell. Last-set technique: Myo-reps after last set: rest 5 seconds, then 2 reps; repeat until unable to complete 2 clean reps. Log the regular full-ROM reps only; perform extensions separately and do not count them toward progression. Skip if uncomfortable.
+Lateral Raise, Leverage Machine / 2x8-10 @10+ / 0lb+ / 90s / warmup: 1x8 60%
+
+// One working set to start; add a second only if well tolerated. Keep 3 reps in reserve. No automatic load increase. Swap options: Seated DB Good Morning.
+Back Extension, Bodyweight / 1x10 @7+ / 0lb+ / 90s / warmup: 1x8 60%
+
+// Set 1 = left, set 2 = right. Ten controlled reps on each side; no forced range or failure. No automatic load increase. Swap options: Seated Lateral Flexion.
+Lateral Flexion on Back Extension / 1x10 @7+ (Left), 1x10 @7+ (Right) / 0lb+ / 60s / warmup: 1x8 60%
+
+
+# Week 9 - Block 2
+## Full Body
+// Swap options: Lying Leg Curl; Nordic Ham Curl. Last-set technique: Lengthened partials after the last set, only if comfortable. Log the regular full-ROM reps only; perform extensions separately and do not count them toward progression. Skip if uncomfortable.
+Seated Leg Curl / 2x6-8 @10+ / 55lb+ / 90s / warmup: 1x8 60%
+
+// 20lb as entered by user; confirm the app uses the same convention for bar weight. Use safeties; never attempt a failed rep. Swap options: Smith Machine Squat; Hack Squat; other squat variation.
+Squat / 1x6-8 @9+, 1x6-8 @10+ / 20lb+ / 240s / warmup: 1x8 50%, 1x5 70%
+
+// 20lb as entered by user; use same convention for bar weight. Use safeties or spotter; no forced failed reps. Swap options: Incline Bench Press, Smith Machine; Incline Bench Press, Dumbbell.
+Incline Bench Press / 1x6-8 @9+, 1x6-8 @10+ / 20lb+ / 240s / warmup: 1x8 50%, 1x5 70%
+
+// Use an incline bench and raise arms in a Y shape. Start light. Swap options: Cable Y Raise; Lateral Raise, Leverage Machine.
+Incline DB Y Raise / 1x8-10 @10+ / 5lb+ / 90s / warmup: 1x8 60%
+
+// Wide grip; replaces the wide-grip pull-up. Swap options: Single-arm cable pulldown. Last-set technique: Lengthened partials after the last set, only if comfortable. Log the regular full-ROM reps only; perform extensions separately and do not count them toward progression. Skip if uncomfortable.
+wide: Lat Pulldown / 1x6-8 @9+, 1x6-8 @10+ / 15lb+ / 150s / warmup: 1x8 60%
+
+// Same exercise on Full Body and Lower. Increase only after the Lower session, never twice in the same week. Swap options: Calf Press on Leg Press; Donkey Calf Raise. Last-set technique: Lengthened partials after the last set, only if comfortable. Log the regular full-ROM reps only; perform extensions separately and do not count them toward progression. Skip if uncomfortable.
+Standing Calf Raise, Smith Machine / 1x6-8 @10+ / 20lb+ / 90s / warmup: 1x8 60%
+
+## Upper
+// Close grip; keep separate load from wide-grip pulldown. Swap options: Single-arm cable pulldown. Last-set technique: Lengthened partials after the last set, only if comfortable. Log the regular full-ROM reps only; perform extensions separately and do not count them toward progression. Skip if uncomfortable.
+close: Lat Pulldown / 1x8-10 @9+, 1x8-10 @10+ / 0lb+ / 150s / warmup: 1x8 50%, 1x5 70%
+
+// Use the chest-supported setup, not unsupported T-bar rows. Swap options: Chest-supported machine row; chest-supported dumbbell row. Last-set technique: Two drop sets after the last working set, reducing load about 25% each time. Log the regular full-ROM reps only; perform extensions separately and do not count them toward progression. Skip if uncomfortable.
+T Bar Row / 1x8-10 @9+, 1x8-10 @10+ / 0lb+ / 150s / warmup: 1x8 50%, 1x5 70%
+
+// Swap options: Shrug, Barbell; cable shrug-in.
+Shrug, Leverage Machine / 1x6-8 @10+ / 0lb+ / 90s / warmup: 1x8 60%
+
+// Swap options: Bench Press, Smith Machine; Bench Press, Dumbbell. Last-set technique: Optional 30-second loaded stretch after last set only if shoulder is comfortable. Log the regular full-ROM reps only; perform extensions separately and do not count them toward progression. Skip if uncomfortable.
+Chest Press, Leverage Machine / 1x8-10 @9+, 1x8-10 @10+ / 0lb+ / 240s / warmup: 1x8 50%, 1x5 70%
+
+// Set cable around hip height; perform reps on each side before marking each set complete. Swap options: Lateral Raise, Dumbbell; Lateral Raise, Leverage Machine.
+Lateral Raise, Cable / 2x8-10 @10+ / 0lb+ / 90s / warmup: 1x8 60%
+
+// Use one arm at a time; perform the prescribed reps on each side before marking a set complete. Swap options: Lying reverse dumbbell fly; reverse cable crossover.
+Reverse Fly, Leverage Machine / 1x8-10 @10+ / 0lb+ / 90s / warmup: 1x8 60%
+
+// Swap options: Weighted Crunch; machine crunch.
+Crunch, Cable / 2x6-8 @10+ / 0lb+ / 90s / warmup: 1x8 60%
+
+// One working set to start; add a second only if well tolerated. Keep 3 reps in reserve. No automatic load increase. Swap options: Seated DB Good Morning.
+Back Extension, Bodyweight / 1x10 @7+ / 0lb+ / 90s / warmup: 1x8 60%
+
+// Set 1 = left, set 2 = right. Ten controlled reps on each side; no forced range or failure. No automatic load increase. Swap options: Seated Lateral Flexion.
+Lateral Flexion on Back Extension / 1x10 @7+ (Left), 1x10 @7+ (Right) / 0lb+ / 60s / warmup: 1x8 60%
+
+## Lower
+// Swap options: Reverse Nordic; Sissy Squat. Last-set technique: Lengthened partials after the last set, only if comfortable. Log the regular full-ROM reps only; perform extensions separately and do not count them toward progression. Skip if uncomfortable.
+Leg Extension / 2x8-10 @10+ / 0lb+ / 90s / warmup: 1x8 60%
+
+// Swap options: Romanian Deadlift, Dumbbell; seated cable deadlift.
+Romanian Deadlift, Barbell / 1x6-8 @8+, 1x6-8 @9+ / 0lb+ / 150s / warmup: 1x8 50%, 1x5 70%
+
+// Swap options: Hip Thrust, Barbell; 45-degree back extension.
+Hip Thrust, Leverage Machine / 1x6-8 @9+, 1x6-8 @10+ / 0lb+ / 150s / warmup: 1x8 50%, 1x5 70%
+
+// Stop at technical failure; do not attempt a failed rep. Swap options: Squat, Smith Machine; Squat, Barbell.
+Leg Press / 1x6-8 @10+ / 0lb+ / 150s / warmup: 1x8 50%, 1x5 70%
+
+// Same exercise on Full Body and Lower. Increase only after the Lower session, never twice in the same week. Swap options: Calf Press on Leg Press; Donkey Calf Raise. Last-set technique: Lengthened partials after the last set, only if comfortable. Log the regular full-ROM reps only; perform extensions separately and do not count them toward progression. Skip if uncomfortable.
+Standing Calf Raise, Smith Machine / 2x8-10 @10+ / 20lb+ / 90s / warmup: 1x8 60%
+
+## Arms and Delts
+// Perform Bayesian curl with cable behind body. Swap options: Incline Curl; standing dumbbell curl.
+Bicep Curl, Cable / 2x6-8 @10+ / 0lb+ / 90s / warmup: 1x8 60%
+
+// Use overhead cable setup. Swap options: Overhead dumbbell triceps extension; Skullcrusher.
+Triceps Extension, Cable / 2x8-10 @10+ / 0lb+ / 90s / warmup: 1x8 60%
+
+// Modified Zottman: hammer grip upward, palms up on descent. Swap options: Standard hammer curl; preacher hammer curl.
+Hammer Curl / 1x8-10 @10+ / 0lb+ / 90s / warmup: 1x8 60%
+
+// Cable triceps kickback, not a glute kickback; keep upper arm behind torso. Swap options: Seated dip machine; close-grip dip. Last-set technique: Two drop sets after the last working set, reducing load about 25% each time. Log the regular full-ROM reps only; perform extensions separately and do not count them toward progression. Skip if uncomfortable.
+Cable Kickback / 2x8-10 @10+ / 0lb+ / 90s / warmup: 1x8 60%
+
+// Swap options: Cable wrist curl.
+Wrist Curl, Dumbbell / 2x8-10 @10+ / 0lb+ / 90s / warmup: 1x8 60%
+
+// Swap options: Cable wrist extension.
+Reverse Wrist Curl, Dumbbell / 2x8-10 @10+ / 0lb+ / 90s / warmup: 1x8 60%
+
+// Alternate arms; reps per arm. Swap options: Bicep Curl, Barbell; Bicep Curl, EZ Bar. Last-set technique: Two drop sets after the last working set, reducing load about 25% each time. Log the regular full-ROM reps only; perform extensions separately and do not count them toward progression. Skip if uncomfortable.
+Bicep Curl, Dumbbell / 1x6-8 @10+ / 0lb+ / 90s / warmup: 1x8 60%
+
+// Swap options: Lateral Raise, Cable; Lateral Raise, Dumbbell. Last-set technique: Myo-reps after last set: rest 5 seconds, then 2 reps; repeat until unable to complete 2 clean reps. Log the regular full-ROM reps only; perform extensions separately and do not count them toward progression. Skip if uncomfortable.
+Lateral Raise, Leverage Machine / 2x8-10 @10+ / 0lb+ / 90s / warmup: 1x8 60%
+
+// One working set to start; add a second only if well tolerated. Keep 3 reps in reserve. No automatic load increase. Swap options: Seated DB Good Morning.
+Back Extension, Bodyweight / 1x10 @7+ / 0lb+ / 90s / warmup: 1x8 60%
+
+// Set 1 = left, set 2 = right. Ten controlled reps on each side; no forced range or failure. No automatic load increase. Swap options: Seated Lateral Flexion.
+Lateral Flexion on Back Extension / 1x10 @7+ (Left), 1x10 @7+ (Right) / 0lb+ / 60s / warmup: 1x8 60%
+
+
+# Week 10 - Block 2
+## Full Body
+// Swap options: Lying Leg Curl; Nordic Ham Curl. Last-set technique: Lengthened partials after the last set, only if comfortable. Log the regular full-ROM reps only; perform extensions separately and do not count them toward progression. Skip if uncomfortable.
+Seated Leg Curl / 2x6-8 @10+ / 55lb+ / 90s / warmup: 1x8 60%
+
+// 20lb as entered by user; confirm the app uses the same convention for bar weight. Use safeties; never attempt a failed rep. Swap options: Smith Machine Squat; Hack Squat; other squat variation.
+Squat / 1x6-8 @9+, 1x6-8 @10+ / 20lb+ / 240s / warmup: 1x8 50%, 1x5 70%
+
+// 20lb as entered by user; use same convention for bar weight. Use safeties or spotter; no forced failed reps. Swap options: Incline Bench Press, Smith Machine; Incline Bench Press, Dumbbell.
+Incline Bench Press / 1x6-8 @9+, 1x6-8 @10+ / 20lb+ / 240s / warmup: 1x8 50%, 1x5 70%
+
+// Use an incline bench and raise arms in a Y shape. Start light. Swap options: Cable Y Raise; Lateral Raise, Leverage Machine.
+Incline DB Y Raise / 1x8-10 @10+ / 5lb+ / 90s / warmup: 1x8 60%
+
+// Wide grip; replaces the wide-grip pull-up. Swap options: Single-arm cable pulldown. Last-set technique: Lengthened partials after the last set, only if comfortable. Log the regular full-ROM reps only; perform extensions separately and do not count them toward progression. Skip if uncomfortable.
+wide: Lat Pulldown / 1x6-8 @9+, 1x6-8 @10+ / 15lb+ / 150s / warmup: 1x8 60%
+
+// Same exercise on Full Body and Lower. Increase only after the Lower session, never twice in the same week. Swap options: Calf Press on Leg Press; Donkey Calf Raise. Last-set technique: Lengthened partials after the last set, only if comfortable. Log the regular full-ROM reps only; perform extensions separately and do not count them toward progression. Skip if uncomfortable.
+Standing Calf Raise, Smith Machine / 1x6-8 @10+ / 20lb+ / 90s / warmup: 1x8 60%
+
+## Upper
+// Close grip; keep separate load from wide-grip pulldown. Swap options: Single-arm cable pulldown. Last-set technique: Lengthened partials after the last set, only if comfortable. Log the regular full-ROM reps only; perform extensions separately and do not count them toward progression. Skip if uncomfortable.
+close: Lat Pulldown / 1x8-10 @9+, 1x8-10 @10+ / 0lb+ / 150s / warmup: 1x8 50%, 1x5 70%
+
+// Use the chest-supported setup, not unsupported T-bar rows. Swap options: Chest-supported machine row; chest-supported dumbbell row. Last-set technique: Two drop sets after the last working set, reducing load about 25% each time. Log the regular full-ROM reps only; perform extensions separately and do not count them toward progression. Skip if uncomfortable.
+T Bar Row / 1x8-10 @9+, 1x8-10 @10+ / 0lb+ / 150s / warmup: 1x8 50%, 1x5 70%
+
+// Swap options: Shrug, Barbell; cable shrug-in.
+Shrug, Leverage Machine / 1x6-8 @10+ / 0lb+ / 90s / warmup: 1x8 60%
+
+// Swap options: Bench Press, Smith Machine; Bench Press, Dumbbell. Last-set technique: Optional 30-second loaded stretch after last set only if shoulder is comfortable. Log the regular full-ROM reps only; perform extensions separately and do not count them toward progression. Skip if uncomfortable.
+Chest Press, Leverage Machine / 1x8-10 @9+, 1x8-10 @10+ / 0lb+ / 240s / warmup: 1x8 50%, 1x5 70%
+
+// Set cable around hip height; perform reps on each side before marking each set complete. Swap options: Lateral Raise, Dumbbell; Lateral Raise, Leverage Machine.
+Lateral Raise, Cable / 2x8-10 @10+ / 0lb+ / 90s / warmup: 1x8 60%
+
+// Use one arm at a time; perform the prescribed reps on each side before marking a set complete. Swap options: Lying reverse dumbbell fly; reverse cable crossover.
+Reverse Fly, Leverage Machine / 1x8-10 @10+ / 0lb+ / 90s / warmup: 1x8 60%
+
+// Swap options: Weighted Crunch; machine crunch.
+Crunch, Cable / 2x6-8 @10+ / 0lb+ / 90s / warmup: 1x8 60%
+
+// One working set to start; add a second only if well tolerated. Keep 3 reps in reserve. No automatic load increase. Swap options: Seated DB Good Morning.
+Back Extension, Bodyweight / 1x10 @7+ / 0lb+ / 90s / warmup: 1x8 60%
+
+// Set 1 = left, set 2 = right. Ten controlled reps on each side; no forced range or failure. No automatic load increase. Swap options: Seated Lateral Flexion.
+Lateral Flexion on Back Extension / 1x10 @7+ (Left), 1x10 @7+ (Right) / 0lb+ / 60s / warmup: 1x8 60%
+
+## Lower
+// Swap options: Reverse Nordic; Sissy Squat. Last-set technique: Lengthened partials after the last set, only if comfortable. Log the regular full-ROM reps only; perform extensions separately and do not count them toward progression. Skip if uncomfortable.
+Leg Extension / 2x8-10 @10+ / 0lb+ / 90s / warmup: 1x8 60%
+
+// Swap options: Romanian Deadlift, Dumbbell; seated cable deadlift.
+Romanian Deadlift, Barbell / 1x6-8 @8+, 1x6-8 @9+ / 0lb+ / 150s / warmup: 1x8 50%, 1x5 70%
+
+// Swap options: Hip Thrust, Barbell; 45-degree back extension.
+Hip Thrust, Leverage Machine / 1x6-8 @9+, 1x6-8 @10+ / 0lb+ / 150s / warmup: 1x8 50%, 1x5 70%
+
+// Stop at technical failure; do not attempt a failed rep. Swap options: Squat, Smith Machine; Squat, Barbell.
+Leg Press / 1x6-8 @10+ / 0lb+ / 150s / warmup: 1x8 50%, 1x5 70%
+
+// Same exercise on Full Body and Lower. Increase only after the Lower session, never twice in the same week. Swap options: Calf Press on Leg Press; Donkey Calf Raise. Last-set technique: Lengthened partials after the last set, only if comfortable. Log the regular full-ROM reps only; perform extensions separately and do not count them toward progression. Skip if uncomfortable.
+Standing Calf Raise, Smith Machine / 2x8-10 @10+ / 20lb+ / 90s / warmup: 1x8 60%
+
+## Arms and Delts
+// Perform Bayesian curl with cable behind body. Swap options: Incline Curl; standing dumbbell curl.
+Bicep Curl, Cable / 2x6-8 @10+ / 0lb+ / 90s / warmup: 1x8 60%
+
+// Use overhead cable setup. Swap options: Overhead dumbbell triceps extension; Skullcrusher.
+Triceps Extension, Cable / 2x8-10 @10+ / 0lb+ / 90s / warmup: 1x8 60%
+
+// Modified Zottman: hammer grip upward, palms up on descent. Swap options: Standard hammer curl; preacher hammer curl.
+Hammer Curl / 1x8-10 @10+ / 0lb+ / 90s / warmup: 1x8 60%
+
+// Cable triceps kickback, not a glute kickback; keep upper arm behind torso. Swap options: Seated dip machine; close-grip dip. Last-set technique: Two drop sets after the last working set, reducing load about 25% each time. Log the regular full-ROM reps only; perform extensions separately and do not count them toward progression. Skip if uncomfortable.
+Cable Kickback / 2x8-10 @10+ / 0lb+ / 90s / warmup: 1x8 60%
+
+// Swap options: Cable wrist curl.
+Wrist Curl, Dumbbell / 2x8-10 @10+ / 0lb+ / 90s / warmup: 1x8 60%
+
+// Swap options: Cable wrist extension.
+Reverse Wrist Curl, Dumbbell / 2x8-10 @10+ / 0lb+ / 90s / warmup: 1x8 60%
+
+// Alternate arms; reps per arm. Swap options: Bicep Curl, Barbell; Bicep Curl, EZ Bar. Last-set technique: Two drop sets after the last working set, reducing load about 25% each time. Log the regular full-ROM reps only; perform extensions separately and do not count them toward progression. Skip if uncomfortable.
+Bicep Curl, Dumbbell / 1x6-8 @10+ / 0lb+ / 90s / warmup: 1x8 60%
+
+// Swap options: Lateral Raise, Cable; Lateral Raise, Dumbbell. Last-set technique: Myo-reps after last set: rest 5 seconds, then 2 reps; repeat until unable to complete 2 clean reps. Log the regular full-ROM reps only; perform extensions separately and do not count them toward progression. Skip if uncomfortable.
+Lateral Raise, Leverage Machine / 2x8-10 @10+ / 0lb+ / 90s / warmup: 1x8 60%
+
+// One working set to start; add a second only if well tolerated. Keep 3 reps in reserve. No automatic load increase. Swap options: Seated DB Good Morning.
+Back Extension, Bodyweight / 1x10 @7+ / 0lb+ / 90s / warmup: 1x8 60%
+
+// Set 1 = left, set 2 = right. Ten controlled reps on each side; no forced range or failure. No automatic load increase. Swap options: Seated Lateral Flexion.
+Lateral Flexion on Back Extension / 1x10 @7+ (Left), 1x10 @7+ (Right) / 0lb+ / 60s / warmup: 1x8 60%
+
+
+# Week 11 - Block 2
+## Full Body
+// Swap options: Lying Leg Curl; Nordic Ham Curl. Last-set technique: Lengthened partials after the last set, only if comfortable. Log the regular full-ROM reps only; perform extensions separately and do not count them toward progression. Skip if uncomfortable.
+Seated Leg Curl / 2x6-8 @10+ / 55lb+ / 90s / warmup: 1x8 60%
+
+// 20lb as entered by user; confirm the app uses the same convention for bar weight. Use safeties; never attempt a failed rep. Swap options: Smith Machine Squat; Hack Squat; other squat variation.
+Squat / 1x6-8 @9+, 1x6-8 @10+ / 20lb+ / 240s / warmup: 1x8 50%, 1x5 70%
+
+// 20lb as entered by user; use same convention for bar weight. Use safeties or spotter; no forced failed reps. Swap options: Incline Bench Press, Smith Machine; Incline Bench Press, Dumbbell.
+Incline Bench Press / 1x6-8 @9+, 1x6-8 @10+ / 20lb+ / 240s / warmup: 1x8 50%, 1x5 70%
+
+// Use an incline bench and raise arms in a Y shape. Start light. Swap options: Cable Y Raise; Lateral Raise, Leverage Machine.
+Incline DB Y Raise / 1x8-10 @10+ / 5lb+ / 90s / warmup: 1x8 60%
+
+// Wide grip; replaces the wide-grip pull-up. Swap options: Single-arm cable pulldown. Last-set technique: Lengthened partials after the last set, only if comfortable. Log the regular full-ROM reps only; perform extensions separately and do not count them toward progression. Skip if uncomfortable.
+wide: Lat Pulldown / 1x6-8 @9+, 1x6-8 @10+ / 15lb+ / 150s / warmup: 1x8 60%
+
+// Same exercise on Full Body and Lower. Increase only after the Lower session, never twice in the same week. Swap options: Calf Press on Leg Press; Donkey Calf Raise. Last-set technique: Lengthened partials after the last set, only if comfortable. Log the regular full-ROM reps only; perform extensions separately and do not count them toward progression. Skip if uncomfortable.
+Standing Calf Raise, Smith Machine / 1x6-8 @10+ / 20lb+ / 90s / warmup: 1x8 60%
+
+## Upper
+// Close grip; keep separate load from wide-grip pulldown. Swap options: Single-arm cable pulldown. Last-set technique: Lengthened partials after the last set, only if comfortable. Log the regular full-ROM reps only; perform extensions separately and do not count them toward progression. Skip if uncomfortable.
+close: Lat Pulldown / 1x8-10 @9+, 1x8-10 @10+ / 0lb+ / 150s / warmup: 1x8 50%, 1x5 70%
+
+// Use the chest-supported setup, not unsupported T-bar rows. Swap options: Chest-supported machine row; chest-supported dumbbell row. Last-set technique: Two drop sets after the last working set, reducing load about 25% each time. Log the regular full-ROM reps only; perform extensions separately and do not count them toward progression. Skip if uncomfortable.
+T Bar Row / 1x8-10 @9+, 1x8-10 @10+ / 0lb+ / 150s / warmup: 1x8 50%, 1x5 70%
+
+// Swap options: Shrug, Barbell; cable shrug-in.
+Shrug, Leverage Machine / 1x6-8 @10+ / 0lb+ / 90s / warmup: 1x8 60%
+
+// Swap options: Bench Press, Smith Machine; Bench Press, Dumbbell. Last-set technique: Optional 30-second loaded stretch after last set only if shoulder is comfortable. Log the regular full-ROM reps only; perform extensions separately and do not count them toward progression. Skip if uncomfortable.
+Chest Press, Leverage Machine / 1x8-10 @9+, 1x8-10 @10+ / 0lb+ / 240s / warmup: 1x8 50%, 1x5 70%
+
+// Set cable around hip height; perform reps on each side before marking each set complete. Swap options: Lateral Raise, Dumbbell; Lateral Raise, Leverage Machine.
+Lateral Raise, Cable / 2x8-10 @10+ / 0lb+ / 90s / warmup: 1x8 60%
+
+// Use one arm at a time; perform the prescribed reps on each side before marking a set complete. Swap options: Lying reverse dumbbell fly; reverse cable crossover.
+Reverse Fly, Leverage Machine / 1x8-10 @10+ / 0lb+ / 90s / warmup: 1x8 60%
+
+// Swap options: Weighted Crunch; machine crunch.
+Crunch, Cable / 2x6-8 @10+ / 0lb+ / 90s / warmup: 1x8 60%
+
+// One working set to start; add a second only if well tolerated. Keep 3 reps in reserve. No automatic load increase. Swap options: Seated DB Good Morning.
+Back Extension, Bodyweight / 1x10 @7+ / 0lb+ / 90s / warmup: 1x8 60%
+
+// Set 1 = left, set 2 = right. Ten controlled reps on each side; no forced range or failure. No automatic load increase. Swap options: Seated Lateral Flexion.
+Lateral Flexion on Back Extension / 1x10 @7+ (Left), 1x10 @7+ (Right) / 0lb+ / 60s / warmup: 1x8 60%
+
+## Lower
+// Swap options: Reverse Nordic; Sissy Squat. Last-set technique: Lengthened partials after the last set, only if comfortable. Log the regular full-ROM reps only; perform extensions separately and do not count them toward progression. Skip if uncomfortable.
+Leg Extension / 2x8-10 @10+ / 0lb+ / 90s / warmup: 1x8 60%
+
+// Swap options: Romanian Deadlift, Dumbbell; seated cable deadlift.
+Romanian Deadlift, Barbell / 1x6-8 @8+, 1x6-8 @9+ / 0lb+ / 150s / warmup: 1x8 50%, 1x5 70%
+
+// Swap options: Hip Thrust, Barbell; 45-degree back extension.
+Hip Thrust, Leverage Machine / 1x6-8 @9+, 1x6-8 @10+ / 0lb+ / 150s / warmup: 1x8 50%, 1x5 70%
+
+// Stop at technical failure; do not attempt a failed rep. Swap options: Squat, Smith Machine; Squat, Barbell.
+Leg Press / 1x6-8 @10+ / 0lb+ / 150s / warmup: 1x8 50%, 1x5 70%
+
+// Same exercise on Full Body and Lower. Increase only after the Lower session, never twice in the same week. Swap options: Calf Press on Leg Press; Donkey Calf Raise. Last-set technique: Lengthened partials after the last set, only if comfortable. Log the regular full-ROM reps only; perform extensions separately and do not count them toward progression. Skip if uncomfortable.
+Standing Calf Raise, Smith Machine / 2x8-10 @10+ / 20lb+ / 90s / warmup: 1x8 60%
+
+## Arms and Delts
+// Perform Bayesian curl with cable behind body. Swap options: Incline Curl; standing dumbbell curl.
+Bicep Curl, Cable / 2x6-8 @10+ / 0lb+ / 90s / warmup: 1x8 60%
+
+// Use overhead cable setup. Swap options: Overhead dumbbell triceps extension; Skullcrusher.
+Triceps Extension, Cable / 2x8-10 @10+ / 0lb+ / 90s / warmup: 1x8 60%
+
+// Modified Zottman: hammer grip upward, palms up on descent. Swap options: Standard hammer curl; preacher hammer curl.
+Hammer Curl / 1x8-10 @10+ / 0lb+ / 90s / warmup: 1x8 60%
+
+// Cable triceps kickback, not a glute kickback; keep upper arm behind torso. Swap options: Seated dip machine; close-grip dip. Last-set technique: Two drop sets after the last working set, reducing load about 25% each time. Log the regular full-ROM reps only; perform extensions separately and do not count them toward progression. Skip if uncomfortable.
+Cable Kickback / 2x8-10 @10+ / 0lb+ / 90s / warmup: 1x8 60%
+
+// Swap options: Cable wrist curl.
+Wrist Curl, Dumbbell / 2x8-10 @10+ / 0lb+ / 90s / warmup: 1x8 60%
+
+// Swap options: Cable wrist extension.
+Reverse Wrist Curl, Dumbbell / 2x8-10 @10+ / 0lb+ / 90s / warmup: 1x8 60%
+
+// Alternate arms; reps per arm. Swap options: Bicep Curl, Barbell; Bicep Curl, EZ Bar. Last-set technique: Two drop sets after the last working set, reducing load about 25% each time. Log the regular full-ROM reps only; perform extensions separately and do not count them toward progression. Skip if uncomfortable.
+Bicep Curl, Dumbbell / 1x6-8 @10+ / 0lb+ / 90s / warmup: 1x8 60%
+
+// Swap options: Lateral Raise, Cable; Lateral Raise, Dumbbell. Last-set technique: Myo-reps after last set: rest 5 seconds, then 2 reps; repeat until unable to complete 2 clean reps. Log the regular full-ROM reps only; perform extensions separately and do not count them toward progression. Skip if uncomfortable.
+Lateral Raise, Leverage Machine / 2x8-10 @10+ / 0lb+ / 90s / warmup: 1x8 60%
+
+// One working set to start; add a second only if well tolerated. Keep 3 reps in reserve. No automatic load increase. Swap options: Seated DB Good Morning.
+Back Extension, Bodyweight / 1x10 @7+ / 0lb+ / 90s / warmup: 1x8 60%
+
+// Set 1 = left, set 2 = right. Ten controlled reps on each side; no forced range or failure. No automatic load increase. Swap options: Seated Lateral Flexion.
+Lateral Flexion on Back Extension / 1x10 @7+ (Left), 1x10 @7+ (Right) / 0lb+ / 60s / warmup: 1x8 60%
+
+
+# Week 12 - Block 2
+## Full Body
+// Swap options: Lying Leg Curl; Nordic Ham Curl. Last-set technique: Lengthened partials after the last set, only if comfortable. Log the regular full-ROM reps only; perform extensions separately and do not count them toward progression. Skip if uncomfortable.
+Seated Leg Curl / 2x6-8 @10+ / 55lb+ / 90s / warmup: 1x8 60%
+
+// 20lb as entered by user; confirm the app uses the same convention for bar weight. Use safeties; never attempt a failed rep. Swap options: Smith Machine Squat; Hack Squat; other squat variation.
+Squat / 1x6-8 @9+, 1x6-8 @10+ / 20lb+ / 240s / warmup: 1x8 50%, 1x5 70%
+
+// 20lb as entered by user; use same convention for bar weight. Use safeties or spotter; no forced failed reps. Swap options: Incline Bench Press, Smith Machine; Incline Bench Press, Dumbbell.
+Incline Bench Press / 1x6-8 @9+, 1x6-8 @10+ / 20lb+ / 240s / warmup: 1x8 50%, 1x5 70%
+
+// Use an incline bench and raise arms in a Y shape. Start light. Swap options: Cable Y Raise; Lateral Raise, Leverage Machine.
+Incline DB Y Raise / 1x8-10 @10+ / 5lb+ / 90s / warmup: 1x8 60%
+
+// Wide grip; replaces the wide-grip pull-up. Swap options: Single-arm cable pulldown. Last-set technique: Lengthened partials after the last set, only if comfortable. Log the regular full-ROM reps only; perform extensions separately and do not count them toward progression. Skip if uncomfortable.
+wide: Lat Pulldown / 1x6-8 @9+, 1x6-8 @10+ / 15lb+ / 150s / warmup: 1x8 60%
+
+// Same exercise on Full Body and Lower. Increase only after the Lower session, never twice in the same week. Swap options: Calf Press on Leg Press; Donkey Calf Raise. Last-set technique: Lengthened partials after the last set, only if comfortable. Log the regular full-ROM reps only; perform extensions separately and do not count them toward progression. Skip if uncomfortable.
+Standing Calf Raise, Smith Machine / 1x6-8 @10+ / 20lb+ / 90s / warmup: 1x8 60%
+
+## Upper
+// Close grip; keep separate load from wide-grip pulldown. Swap options: Single-arm cable pulldown. Last-set technique: Lengthened partials after the last set, only if comfortable. Log the regular full-ROM reps only; perform extensions separately and do not count them toward progression. Skip if uncomfortable.
+close: Lat Pulldown / 1x8-10 @9+, 1x8-10 @10+ / 0lb+ / 150s / warmup: 1x8 50%, 1x5 70%
+
+// Use the chest-supported setup, not unsupported T-bar rows. Swap options: Chest-supported machine row; chest-supported dumbbell row. Last-set technique: Two drop sets after the last working set, reducing load about 25% each time. Log the regular full-ROM reps only; perform extensions separately and do not count them toward progression. Skip if uncomfortable.
+T Bar Row / 1x8-10 @9+, 1x8-10 @10+ / 0lb+ / 150s / warmup: 1x8 50%, 1x5 70%
+
+// Swap options: Shrug, Barbell; cable shrug-in.
+Shrug, Leverage Machine / 1x6-8 @10+ / 0lb+ / 90s / warmup: 1x8 60%
+
+// Swap options: Bench Press, Smith Machine; Bench Press, Dumbbell. Last-set technique: Optional 30-second loaded stretch after last set only if shoulder is comfortable. Log the regular full-ROM reps only; perform extensions separately and do not count them toward progression. Skip if uncomfortable.
+Chest Press, Leverage Machine / 1x8-10 @9+, 1x8-10 @10+ / 0lb+ / 240s / warmup: 1x8 50%, 1x5 70%
+
+// Set cable around hip height; perform reps on each side before marking each set complete. Swap options: Lateral Raise, Dumbbell; Lateral Raise, Leverage Machine.
+Lateral Raise, Cable / 2x8-10 @10+ / 0lb+ / 90s / warmup: 1x8 60%
+
+// Use one arm at a time; perform the prescribed reps on each side before marking a set complete. Swap options: Lying reverse dumbbell fly; reverse cable crossover.
+Reverse Fly, Leverage Machine / 1x8-10 @10+ / 0lb+ / 90s / warmup: 1x8 60%
+
+// Swap options: Weighted Crunch; machine crunch.
+Crunch, Cable / 2x6-8 @10+ / 0lb+ / 90s / warmup: 1x8 60%
+
+// One working set to start; add a second only if well tolerated. Keep 3 reps in reserve. No automatic load increase. Swap options: Seated DB Good Morning.
+Back Extension, Bodyweight / 1x10 @7+ / 0lb+ / 90s / warmup: 1x8 60%
+
+// Set 1 = left, set 2 = right. Ten controlled reps on each side; no forced range or failure. No automatic load increase. Swap options: Seated Lateral Flexion.
+Lateral Flexion on Back Extension / 1x10 @7+ (Left), 1x10 @7+ (Right) / 0lb+ / 60s / warmup: 1x8 60%
+
+## Lower
+// Swap options: Reverse Nordic; Sissy Squat. Last-set technique: Lengthened partials after the last set, only if comfortable. Log the regular full-ROM reps only; perform extensions separately and do not count them toward progression. Skip if uncomfortable.
+Leg Extension / 2x8-10 @10+ / 0lb+ / 90s / warmup: 1x8 60%
+
+// Swap options: Romanian Deadlift, Dumbbell; seated cable deadlift.
+Romanian Deadlift, Barbell / 1x6-8 @8+, 1x6-8 @9+ / 0lb+ / 150s / warmup: 1x8 50%, 1x5 70%
+
+// Swap options: Hip Thrust, Barbell; 45-degree back extension.
+Hip Thrust, Leverage Machine / 1x6-8 @9+, 1x6-8 @10+ / 0lb+ / 150s / warmup: 1x8 50%, 1x5 70%
+
+// Stop at technical failure; do not attempt a failed rep. Swap options: Squat, Smith Machine; Squat, Barbell.
+Leg Press / 1x6-8 @10+ / 0lb+ / 150s / warmup: 1x8 50%, 1x5 70%
+
+// Same exercise on Full Body and Lower. Increase only after the Lower session, never twice in the same week. Swap options: Calf Press on Leg Press; Donkey Calf Raise. Last-set technique: Lengthened partials after the last set, only if comfortable. Log the regular full-ROM reps only; perform extensions separately and do not count them toward progression. Skip if uncomfortable.
+Standing Calf Raise, Smith Machine / 2x8-10 @10+ / 20lb+ / 90s / warmup: 1x8 60%
+
+## Arms and Delts
+// Perform Bayesian curl with cable behind body. Swap options: Incline Curl; standing dumbbell curl.
+Bicep Curl, Cable / 2x6-8 @10+ / 0lb+ / 90s / warmup: 1x8 60%
+
+// Use overhead cable setup. Swap options: Overhead dumbbell triceps extension; Skullcrusher.
+Triceps Extension, Cable / 2x8-10 @10+ / 0lb+ / 90s / warmup: 1x8 60%
+
+// Modified Zottman: hammer grip upward, palms up on descent. Swap options: Standard hammer curl; preacher hammer curl.
+Hammer Curl / 1x8-10 @10+ / 0lb+ / 90s / warmup: 1x8 60%
+
+// Cable triceps kickback, not a glute kickback; keep upper arm behind torso. Swap options: Seated dip machine; close-grip dip. Last-set technique: Two drop sets after the last working set, reducing load about 25% each time. Log the regular full-ROM reps only; perform extensions separately and do not count them toward progression. Skip if uncomfortable.
+Cable Kickback / 2x8-10 @10+ / 0lb+ / 90s / warmup: 1x8 60%
+
+// Swap options: Cable wrist curl.
+Wrist Curl, Dumbbell / 2x8-10 @10+ / 0lb+ / 90s / warmup: 1x8 60%
+
+// Swap options: Cable wrist extension.
+Reverse Wrist Curl, Dumbbell / 2x8-10 @10+ / 0lb+ / 90s / warmup: 1x8 60%
+
+// Alternate arms; reps per arm. Swap options: Bicep Curl, Barbell; Bicep Curl, EZ Bar. Last-set technique: Two drop sets after the last working set, reducing load about 25% each time. Log the regular full-ROM reps only; perform extensions separately and do not count them toward progression. Skip if uncomfortable.
+Bicep Curl, Dumbbell / 1x6-8 @10+ / 0lb+ / 90s / warmup: 1x8 60%
+
+// Swap options: Lateral Raise, Cable; Lateral Raise, Dumbbell. Last-set technique: Myo-reps after last set: rest 5 seconds, then 2 reps; repeat until unable to complete 2 clean reps. Log the regular full-ROM reps only; perform extensions separately and do not count them toward progression. Skip if uncomfortable.
+Lateral Raise, Leverage Machine / 2x8-10 @10+ / 0lb+ / 90s / warmup: 1x8 60%
+
+// One working set to start; add a second only if well tolerated. Keep 3 reps in reserve. No automatic load increase. Swap options: Seated DB Good Morning.
+Back Extension, Bodyweight / 1x10 @7+ / 0lb+ / 90s / warmup: 1x8 60%
+
+// Set 1 = left, set 2 = right. Ten controlled reps on each side; no forced range or failure. No automatic load increase. Swap options: Seated Lateral Flexion.
+Lateral Flexion on Back Extension / 1x10 @7+ (Left), 1x10 @7+ (Right) / 0lb+ / 60s / warmup: 1x8 60%
+
+
